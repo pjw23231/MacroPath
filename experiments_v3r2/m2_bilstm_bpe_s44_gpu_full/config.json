@@ -1,0 +1,36 @@
+{
+ "task": "m2",
+ "encoder": "bilstm",
+ "tokenizer": "bpe",
+ "seed": 44,
+ "model_kw": {
+  "kind": "bilstm",
+  "hidden": 128,
+  "emb": 128,
+  "layers": 2,
+  "heads": 4,
+  "ff": 512,
+  "dropout": 0.2,
+  "max_len": 208
+ },
+ "n_out": 4,
+ "max_len": 200,
+ "params": 1685508,
+ "train_items": 43268,
+ "train_sec": 688.7674016952515,
+ "device": "cuda",
+ "data_dir": "data/processed_v3r2",
+ "tok_path": "data/processed_v3r2/tokenizers/bpe.json",
+ "train_kw": {
+  "lr": 0.001,
+  "epochs": 15,
+  "epochs_run": 9,
+  "bs": 64,
+  "patience": 2,
+  "min_epochs": 4,
+  "o_weight": null,
+  "max_train": null
+ },
+ "finetune": null,
+ "init_encoder": null
+}

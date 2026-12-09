@@ -1,0 +1,24 @@
+{
+ "objective": "MLM (BERT식: 15% 선택, 80/10/10)",
+ "tokenizer": "bpe",
+ "tok_path": "data/processed_v3r/tokenizers/bpe.json",
+ "model_kw": {
+  "hidden": 256,
+  "layers": 4,
+  "heads": 4,
+  "ff": 1024,
+  "dropout": 0.1,
+  "max_len": 264,
+  "emb_init": true
+ },
+ "max_len_tokens": 96,
+ "epochs": 40,
+ "bs": 128,
+ "lr": 0.0005,
+ "sentences": 47263,
+ "val_sentences": 964,
+ "params": 5281856,
+ "corpus": "processed_v3r train+val (봉인·T0 이후·홀드아웃 제외)",
+ "best_val_loss": 2.6699886657815437,
+ "device": "cuda"
+}

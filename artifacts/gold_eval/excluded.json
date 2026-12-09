@@ -1,0 +1,21 @@
+[
+  {
+    "sid": "10053212-0407",
+    "doc_id": "10053212",
+    "meeting_date": "2019-07-18",
+    "release_date": "2019-08-06",
+    "year": 2019,
+    "title": "금융통화위원회 의사록(2019년도 제13차)(2019.7.18.)",
+    "text": "나. 수신 6월 중 은행 수신은 큰 폭 증가하였음",
+    "mentions": [],
+    "modality": "FACT",
+    "relations": [],
+    "note": "TAG: 문장분리 | PATH: 없음 (6월 은행 수신 UP, 큰 폭) | OOS: 은행 수신",
+    "split": "test",
+    "silver": {
+      "mentions": [],
+      "modality": "FACT",
+      "relations": []
+    }
+  }
+]

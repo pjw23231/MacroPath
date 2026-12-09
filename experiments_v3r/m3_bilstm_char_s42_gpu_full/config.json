@@ -1,0 +1,35 @@
+{
+ "task": "m3",
+ "encoder": "bilstm",
+ "tokenizer": "char",
+ "seed": 42,
+ "model_kw": {
+  "kind": "bilstm",
+  "hidden": 128,
+  "emb": 128,
+  "layers": 2,
+  "heads": 4,
+  "ff": 512,
+  "dropout": 0.2,
+  "max_len": 208
+ },
+ "n_out": 3,
+ "max_len": 200,
+ "params": 982787,
+ "train_items": 29319,
+ "train_sec": 1069.5537745952606,
+ "device": "cuda",
+ "data_dir": "data/processed_v3r",
+ "tok_path": "data/processed_v3r/tokenizers/char.json",
+ "train_kw": {
+  "lr": 0.001,
+  "epochs": 15,
+  "epochs_run": 13,
+  "bs": 64,
+  "patience": 2,
+  "min_epochs": 4,
+  "o_weight": null,
+  "max_train": null
+ },
+ "finetune": null
+}

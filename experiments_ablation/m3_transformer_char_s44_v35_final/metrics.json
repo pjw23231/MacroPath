@@ -1,0 +1,33 @@
+{
+ "task": "m3",
+ "encoder": "transformer",
+ "tokenizer": "char",
+ "seed": 44,
+ "model_kw": {
+  "kind": "transformer",
+  "hidden": 192,
+  "emb": 128,
+  "layers": 2,
+  "heads": 4,
+  "ff": 768,
+  "dropout": 0.1,
+  "max_len": 208
+ },
+ "n_out": 3,
+ "max_len": 200,
+ "params": 1194051,
+ "train_items": 36366,
+ "train_sec": 697.4724907875061,
+ "device": "cuda",
+ "val_best": 0.823598922086317,
+ "test_silver": {
+  "accuracy": 0.8595878449179183,
+  "macro_f1": 0.7793532752911038,
+  "per_class": {
+   "NONE": 0.902,
+   "FWD": 0.8074,
+   "BWD": 0.6286
+  },
+  "causal_f1": 0.7746331236897275
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "kind": "ft",
+ "unit": "bpe",
+ "tok_path": "data/processed_v3r/tokenizers/bpe.json",
+ "dim": 128,
+ "window": 5,
+ "neg": 5,
+ "epochs": 3,
+ "subsample_t": 0.0001,
+ "buckets": 100000,
+ "sentences": 48227,
+ "tokens": 1633778,
+ "history": [
+  {
+   "epoch": 1,
+   "pairs": 5956098,
+   "loss": 2.658386710645715,
+   "sec": 9.20462155342102
+  },
+  {
+   "epoch": 2,
+   "pairs": 5957798,
+   "loss": 2.2676007264013784,
+   "sec": 18.453328609466553
+  },
+  {
+   "epoch": 3,
+   "pairs": 5953813,
+   "loss": 2.165949805385897,
+   "sec": 27.571614027023315
+  }
+ ]
+}

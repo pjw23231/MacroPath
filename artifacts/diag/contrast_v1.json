@@ -1,0 +1,4635 @@
+{
+ "contrast": {
+  "rows": [
+   {
+    "pair": "A01",
+    "cat": "A 변화율↔수준",
+    "text": "소비자물가 상승률이 2%대로 둔화되었다.",
+    "target": "소비자물가 상승률",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "변화율",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "A01a",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A01",
+    "cat": "A 변화율↔수준",
+    "text": "소비자물가가 전월 대비 하락하였다.",
+    "target": "소비자물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "수준",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "A01b",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A02",
+    "cat": "A 변화율↔수준",
+    "text": "물가 상승세가 둔화되었다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "변화율",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "A02a",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A02",
+    "cat": "A 변화율↔수준",
+    "text": "물가가 하락하였다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "수준",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "A02b",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A03",
+    "cat": "A 변화율↔수준",
+    "text": "가계대출 증가세가 둔화되었다.",
+    "target": "가계대출",
+    "type": "변수",
+    "concept": "가계부채",
+    "aspect": "변화율",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "A03a",
+    "legacy_var": "가계부채",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A03",
+    "cat": "A 변화율↔수준",
+    "text": "가계대출이 감소하였다.",
+    "target": "가계대출",
+    "type": "변수",
+    "concept": "가계부채",
+    "aspect": "수준",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "A03b",
+    "legacy_var": "가계부채",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A04",
+    "cat": "A 변화율↔수준",
+    "text": "수출 증가폭이 축소되었다.",
+    "target": "수출 증가폭",
+    "type": "변수",
+    "concept": "수출",
+    "aspect": "변화율",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "A04a",
+    "legacy_var": "수출",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A04",
+    "cat": "A 변화율↔수준",
+    "text": "수출이 감소하였다.",
+    "target": "수출",
+    "type": "변수",
+    "concept": "수출",
+    "aspect": "수준",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "A04b",
+    "legacy_var": "수출",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A05",
+    "cat": "A 변화율↔수준",
+    "text": "임금 상승률이 낮아졌다.",
+    "target": "임금 상승률",
+    "type": "변수",
+    "concept": "임금",
+    "aspect": "변화율",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "A05a",
+    "legacy_var": "임금",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A05",
+    "cat": "A 변화율↔수준",
+    "text": "명목임금이 하락하였다.",
+    "target": "명목임금",
+    "type": "변수",
+    "concept": "임금",
+    "aspect": "수준",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "A05b",
+    "legacy_var": "임금",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A06",
+    "cat": "A 변화율↔수준",
+    "text": "주택가격 상승세가 둔화되었다.",
+    "target": "주택가격",
+    "type": "변수",
+    "concept": "주택가격",
+    "aspect": "변화율",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "A06a",
+    "legacy_var": "주택가격",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A06",
+    "cat": "A 변화율↔수준",
+    "text": "주택가격이 하락하였다.",
+    "target": "주택가격",
+    "type": "변수",
+    "concept": "주택가격",
+    "aspect": "수준",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "A06b",
+    "legacy_var": "주택가격",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A07",
+    "cat": "A 변화율↔수준",
+    "text": "고용 증가세가 둔화되었다.",
+    "target": "고용",
+    "type": "변수",
+    "concept": "고용",
+    "aspect": "변화율",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "A07a",
+    "legacy_var": "고용",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A07",
+    "cat": "A 변화율↔수준",
+    "text": "고용이 감소하였다.",
+    "target": "고용",
+    "type": "변수",
+    "concept": "고용",
+    "aspect": "수준",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "A07b",
+    "legacy_var": "고용",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A08",
+    "cat": "A 변화율↔수준",
+    "text": "시장금리 상승폭이 축소되었다.",
+    "target": "시장금리",
+    "type": "변수",
+    "concept": "시장금리",
+    "aspect": "변화율",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "A08a",
+    "legacy_var": "시장금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A08",
+    "cat": "A 변화율↔수준",
+    "text": "시장금리가 하락하였다.",
+    "target": "시장금리",
+    "type": "변수",
+    "concept": "시장금리",
+    "aspect": "수준",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "A08b",
+    "legacy_var": "시장금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "B01",
+    "cat": "B 하락폭 축소↔상승",
+    "text": "물가 하락폭이 축소되었다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "추세",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "B01a",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "B01",
+    "cat": "B 하락폭 축소↔상승",
+    "text": "물가가 상승하였다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "B01b",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "B02",
+    "cat": "B 하락폭 축소↔상승",
+    "text": "환율 하락폭이 축소되었다.",
+    "target": "환율",
+    "type": "변수",
+    "concept": "환율",
+    "aspect": "추세",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "B02a",
+    "legacy_var": "환율",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "B02",
+    "cat": "B 하락폭 축소↔상승",
+    "text": "환율이 상승하였다.",
+    "target": "환율",
+    "type": "변수",
+    "concept": "환율",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "B02b",
+    "legacy_var": "환율",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C01",
+    "cat": "C 기대·전망↔실현",
+    "text": "기준금리 인하 기대가 커졌다.",
+    "target": "기준금리 인하",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "전망",
+    "modality": "FACT",
+    "side": "a",
+    "id": "C01a",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C01",
+    "cat": "C 기대·전망↔실현",
+    "text": "한국은행이 기준금리를 인하하였다.",
+    "target": "기준금리",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "C01b",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C02",
+    "cat": "C 기대·전망↔실현",
+    "text": "시장에서는 연내 기준금리 인상을 예상하고 있다.",
+    "target": "기준금리 인상",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "상승",
+    "fact": "전망",
+    "modality": "FORECAST",
+    "side": "a",
+    "id": "C02a",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C02",
+    "cat": "C 기대·전망↔실현",
+    "text": "한국은행은 기준금리를 인상하였다.",
+    "target": "기준금리",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "C02b",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C03",
+    "cat": "C 기대·전망↔실현",
+    "text": "기준금리가 인하될 것으로 전망된다.",
+    "target": "기준금리",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "전망",
+    "modality": "FORECAST",
+    "side": "a",
+    "id": "C03a",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     }
+    }
+   },
+   {
+    "pair": "C03",
+    "cat": "C 기대·전망↔실현",
+    "text": "기준금리가 인하되었다.",
+    "target": "기준금리",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "C03b",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C04",
+    "cat": "C 기대·전망↔실현",
+    "text": "추가 기준금리 인하 가능성이 제기되었다.",
+    "target": "기준금리 인하",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "불확실",
+    "modality": "FACT",
+    "side": "a",
+    "id": "C04a",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     }
+    }
+   },
+   {
+    "pair": "C04",
+    "cat": "C 기대·전망↔실현",
+    "text": "기준금리를 추가로 인하하였다.",
+    "target": "기준금리",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "C04b",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C05",
+    "cat": "C 기대·전망↔실현",
+    "text": "물가가 오를 것으로 예상된다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "전망",
+    "modality": "FORECAST",
+    "side": "a",
+    "id": "C05a",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     }
+    }
+   },
+   {
+    "pair": "C05",
+    "cat": "C 기대·전망↔실현",
+    "text": "물가가 올랐다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "C05b",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C06",
+    "cat": "C 기대·전망↔실현",
+    "text": "경기가 회복될 것이라는 기대가 확산되었다.",
+    "target": "경기",
+    "type": "변수",
+    "concept": "경기",
+    "aspect": "추세",
+    "dir": "상승",
+    "fact": "전망",
+    "modality": "FACT",
+    "side": "a",
+    "id": "C06a",
+    "legacy_var": "경기",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     }
+    }
+   },
+   {
+    "pair": "C06",
+    "cat": "C 기대·전망↔실현",
+    "text": "경기가 회복되었다.",
+    "target": "경기",
+    "type": "변수",
+    "concept": "경기",
+    "aspect": "추세",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "C06b",
+    "legacy_var": "경기",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "D01",
+    "cat": "D 조건↔실현",
+    "text": "기준금리를 인하할 경우 가계부채가 늘어날 수 있다.",
+    "target": "기준금리",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "조건",
+    "modality": "CONDITION",
+    "side": "a",
+    "id": "D01a",
+    "relation": {
+     "cause": "기준금리",
+     "effect": "가계부채",
+     "type": "조건부인과"
+    },
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "CONDITION",
+      "relation": "없음"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    }
+   },
+   {
+    "pair": "D01",
+    "cat": "D 조건↔실현",
+    "text": "기준금리 인하로 가계부채가 늘어났다.",
+    "target": "기준금리 인하",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "D01b",
+    "relation": {
+     "cause": "기준금리",
+     "effect": "가계부채",
+     "type": "인과"
+    },
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT",
+      "relation": "없음"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    }
+   },
+   {
+    "pair": "D02",
+    "cat": "D 조건↔실현",
+    "text": "유가가 상승하면 물가가 오를 것이다.",
+    "target": "유가",
+    "type": "변수",
+    "concept": "원자재가격",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "조건",
+    "modality": "CONDITION",
+    "side": "a",
+    "id": "D02a",
+    "relation": {
+     "cause": "유가",
+     "effect": "물가",
+     "type": "조건부인과"
+    },
+    "legacy_var": "유가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "CONDITION",
+      "relation": "FWD"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "CONDITION",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    }
+   },
+   {
+    "pair": "D02",
+    "cat": "D 조건↔실현",
+    "text": "유가 상승으로 물가가 올랐다.",
+    "target": "유가",
+    "type": "변수",
+    "concept": "원자재가격",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "D02b",
+    "relation": {
+     "cause": "유가",
+     "effect": "물가",
+     "type": "인과"
+    },
+    "legacy_var": "유가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    }
+   },
+   {
+    "pair": "E01",
+    "cat": "E 부정↔실현",
+    "text": "물가가 크게 오르지는 않았다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "부정",
+    "modality": "FACT",
+    "side": "a",
+    "id": "E01a",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "E01",
+    "cat": "E 부정↔실현",
+    "text": "물가가 크게 올랐다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "E01b",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "E02",
+    "cat": "E 부정↔실현",
+    "text": "한국은행은 기준금리를 인하하지 않았다.",
+    "target": "기준금리",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "부정",
+    "modality": "FACT",
+    "side": "a",
+    "id": "E02a",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "E02",
+    "cat": "E 부정↔실현",
+    "text": "한국은행은 기준금리를 인하하였다.",
+    "target": "기준금리",
+    "type": "정책조치",
+    "concept": "기준금리",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "E02b",
+    "legacy_var": "기준금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "E03",
+    "cat": "E 부정↔실현",
+    "text": "환율 상승이 물가에 미친 영향은 크지 않았다.",
+    "target": "환율",
+    "type": "변수",
+    "concept": "환율",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "E03a",
+    "relation": {
+     "cause": "환율",
+     "effect": "물가",
+     "type": "부정된인과"
+    },
+    "legacy_var": "환율",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     }
+    }
+   },
+   {
+    "pair": "E03",
+    "cat": "E 부정↔실현",
+    "text": "환율 상승으로 물가가 올랐다.",
+    "target": "환율",
+    "type": "변수",
+    "concept": "환율",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "E03b",
+    "relation": {
+     "cause": "환율",
+     "effect": "물가",
+     "type": "인과"
+    },
+    "legacy_var": "환율",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    }
+   },
+   {
+    "pair": "F01",
+    "cat": "F 우려↔실현",
+    "text": "인플레이션 우려가 커졌다.",
+    "target": "인플레이션 우려",
+    "type": "위험요인",
+    "concept": "물가",
+    "aspect": "해당없음",
+    "dir": "상승",
+    "fact": "불확실",
+    "modality": "FACT",
+    "side": "a",
+    "id": "F01a",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     }
+    }
+   },
+   {
+    "pair": "F01",
+    "cat": "F 우려↔실현",
+    "text": "물가가 크게 상승하였다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "F01b",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "F02",
+    "cat": "F 우려↔실현",
+    "text": "경기 둔화 우려가 확대되었다.",
+    "target": "경기 둔화 우려",
+    "type": "위험요인",
+    "concept": "경기",
+    "aspect": "해당없음",
+    "dir": "하락",
+    "fact": "불확실",
+    "modality": "FACT",
+    "side": "a",
+    "id": "F02a",
+    "legacy_var": "경기",
+    "out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     }
+    }
+   },
+   {
+    "pair": "F02",
+    "cat": "F 우려↔실현",
+    "text": "경기가 둔화되었다.",
+    "target": "경기",
+    "type": "변수",
+    "concept": "경기",
+    "aspect": "추세",
+    "dir": "하락",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "F02b",
+    "legacy_var": "경기",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "G01",
+    "cat": "G 압력↔실제",
+    "text": "물가 상승압력이 커졌다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "압력·부담",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "G01a",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "G01",
+    "cat": "G 압력↔실제",
+    "text": "물가가 상승하였다.",
+    "target": "물가",
+    "type": "변수",
+    "concept": "물가",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "G01b",
+    "legacy_var": "물가",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "G02",
+    "cat": "G 압력↔실제",
+    "text": "시장금리 상승 압력이 높아졌다.",
+    "target": "시장금리",
+    "type": "변수",
+    "concept": "시장금리",
+    "aspect": "압력·부담",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "a",
+    "id": "G02a",
+    "legacy_var": "시장금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "G02",
+    "cat": "G 압력↔실제",
+    "text": "시장금리가 상승하였다.",
+    "target": "시장금리",
+    "type": "변수",
+    "concept": "시장금리",
+    "aspect": "수준",
+    "dir": "상승",
+    "fact": "실현",
+    "modality": "FACT",
+    "side": "b",
+    "id": "G02b",
+    "legacy_var": "시장금리",
+    "out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   }
+  ],
+  "pairs": [
+   {
+    "pair": "A01",
+    "cat": "A 변화율↔수준",
+    "a": "소비자물가 상승률이 2%대로 둔화되었다.",
+    "b": "소비자물가가 전월 대비 하락하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A02",
+    "cat": "A 변화율↔수준",
+    "a": "물가 상승세가 둔화되었다.",
+    "b": "물가가 하락하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": true,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A03",
+    "cat": "A 변화율↔수준",
+    "a": "가계대출 증가세가 둔화되었다.",
+    "b": "가계대출이 감소하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A04",
+    "cat": "A 변화율↔수준",
+    "a": "수출 증가폭이 축소되었다.",
+    "b": "수출이 감소하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A05",
+    "cat": "A 변화율↔수준",
+    "a": "임금 상승률이 낮아졌다.",
+    "b": "명목임금이 하락하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A06",
+    "cat": "A 변화율↔수준",
+    "a": "주택가격 상승세가 둔화되었다.",
+    "b": "주택가격이 하락하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A07",
+    "cat": "A 변화율↔수준",
+    "a": "고용 증가세가 둔화되었다.",
+    "b": "고용이 감소하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "A08",
+    "cat": "A 변화율↔수준",
+    "a": "시장금리 상승폭이 축소되었다.",
+    "b": "시장금리가 하락하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "B01",
+    "cat": "B 하락폭 축소↔상승",
+    "a": "물가 하락폭이 축소되었다.",
+    "b": "물가가 상승하였다.",
+    "gold_diff": [
+     "aspect",
+     "dir"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "B02",
+    "cat": "B 하락폭 축소↔상승",
+    "a": "환율 하락폭이 축소되었다.",
+    "b": "환율이 상승하였다.",
+    "gold_diff": [
+     "aspect",
+     "dir"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C01",
+    "cat": "C 기대·전망↔실현",
+    "a": "기준금리 인하 기대가 커졌다.",
+    "b": "한국은행이 기준금리를 인하하였다.",
+    "gold_diff": [
+     "fact"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C02",
+    "cat": "C 기대·전망↔실현",
+    "a": "시장에서는 연내 기준금리 인상을 예상하고 있다.",
+    "b": "한국은행은 기준금리를 인상하였다.",
+    "gold_diff": [
+     "fact",
+     "modality"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C03",
+    "cat": "C 기대·전망↔실현",
+    "a": "기준금리가 인하될 것으로 전망된다.",
+    "b": "기준금리가 인하되었다.",
+    "gold_diff": [
+     "fact",
+     "modality"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C04",
+    "cat": "C 기대·전망↔실현",
+    "a": "추가 기준금리 인하 가능성이 제기되었다.",
+    "b": "기준금리를 추가로 인하하였다.",
+    "gold_diff": [
+     "fact"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C05",
+    "cat": "C 기대·전망↔실현",
+    "a": "물가가 오를 것으로 예상된다.",
+    "b": "물가가 올랐다.",
+    "gold_diff": [
+     "fact",
+     "modality"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "C06",
+    "cat": "C 기대·전망↔실현",
+    "a": "경기가 회복될 것이라는 기대가 확산되었다.",
+    "b": "경기가 회복되었다.",
+    "gold_diff": [
+     "fact"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": false,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "D01",
+    "cat": "D 조건↔실현",
+    "a": "기준금리를 인하할 경우 가계부채가 늘어날 수 있다.",
+    "b": "기준금리 인하로 가계부채가 늘어났다.",
+    "gold_diff": [
+     "fact",
+     "modality",
+     "relation"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "CONDITION",
+      "relation": "없음"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT",
+      "relation": "없음"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    }
+   },
+   {
+    "pair": "D02",
+    "cat": "D 조건↔실현",
+    "a": "유가가 상승하면 물가가 오를 것이다.",
+    "b": "유가 상승으로 물가가 올랐다.",
+    "gold_diff": [
+     "fact",
+     "modality",
+     "relation"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": true,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "CONDITION",
+      "relation": "FWD"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "CONDITION",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    }
+   },
+   {
+    "pair": "E01",
+    "cat": "E 부정↔실현",
+    "a": "물가가 크게 오르지는 않았다.",
+    "b": "물가가 크게 올랐다.",
+    "gold_diff": [
+     "fact"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": null,
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "E02",
+    "cat": "E 부정↔실현",
+    "a": "한국은행은 기준금리를 인하하지 않았다.",
+    "b": "한국은행은 기준금리를 인하하였다.",
+    "gold_diff": [
+     "fact"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "E03",
+    "cat": "E 부정↔실현",
+    "a": "환율 상승이 물가에 미친 영향은 크지 않았다.",
+    "b": "환율 상승으로 물가가 올랐다.",
+    "gold_diff": [
+     "relation"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "NONE"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT",
+      "relation": "FWD"
+     }
+    }
+   },
+   {
+    "pair": "F01",
+    "cat": "F 우려↔실현",
+    "a": "인플레이션 우려가 커졌다.",
+    "b": "물가가 크게 상승하였다.",
+    "gold_diff": [
+     "type",
+     "aspect",
+     "fact"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": true,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": false,
+      "dir": null,
+      "modality": "FORECAST"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "F02",
+    "cat": "F 우려↔실현",
+    "a": "경기 둔화 우려가 확대되었다.",
+    "b": "경기가 둔화되었다.",
+    "gold_diff": [
+     "type",
+     "aspect",
+     "fact"
+    ],
+    "distinguished": {
+     "기존 형식 정답": true,
+     "규칙 v1": true,
+     "규칙 v3": true,
+     "모델 v3r s42": false,
+     "모델 v3r s43": true,
+     "모델 v3r s44": true
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": false,
+      "dir": null,
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "DOWN",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "G01",
+    "cat": "G 압력↔실제",
+    "a": "물가 상승압력이 커졌다.",
+    "b": "물가가 상승하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": true,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FORECAST"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   },
+   {
+    "pair": "G02",
+    "cat": "G 압력↔실제",
+    "a": "시장금리 상승 압력이 높아졌다.",
+    "b": "시장금리가 상승하였다.",
+    "gold_diff": [
+     "aspect"
+    ],
+    "distinguished": {
+     "기존 형식 정답": false,
+     "규칙 v1": false,
+     "규칙 v3": false,
+     "모델 v3r s42": false,
+     "모델 v3r s43": false,
+     "모델 v3r s44": false
+    },
+    "a_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    },
+    "b_out": {
+     "기존 형식 정답": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v1": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "규칙 v3": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s42": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s43": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     },
+     "모델 v3r s44": {
+      "found": true,
+      "dir": "UP",
+      "modality": "FACT"
+     }
+    }
+   }
+  ],
+  "summary": {
+   "A 변화율↔수준": {
+    "기존 형식 정답": "0/8",
+    "규칙 v1": "1/8",
+    "규칙 v3": "1/8",
+    "모델 v3r s42": "2/8",
+    "모델 v3r s43": "1/8",
+    "모델 v3r s44": "1/8"
+   },
+   "B 하락폭 축소↔상승": {
+    "기존 형식 정답": "2/2",
+    "규칙 v1": "2/2",
+    "규칙 v3": "2/2",
+    "모델 v3r s42": "2/2",
+    "모델 v3r s43": "2/2",
+    "모델 v3r s44": "2/2"
+   },
+   "C 기대·전망↔실현": {
+    "기존 형식 정답": "3/6",
+    "규칙 v1": "5/6",
+    "규칙 v3": "5/6",
+    "모델 v3r s42": "5/6",
+    "모델 v3r s43": "4/6",
+    "모델 v3r s44": "4/6"
+   },
+   "D 조건↔실현": {
+    "기존 형식 정답": "2/2",
+    "규칙 v1": "0/2",
+    "규칙 v3": "0/2",
+    "모델 v3r s42": "1/2",
+    "모델 v3r s43": "0/2",
+    "모델 v3r s44": "0/2"
+   },
+   "E 부정↔실현": {
+    "기존 형식 정답": "1/3",
+    "규칙 v1": "2/3",
+    "규칙 v3": "2/3",
+    "모델 v3r s42": "2/3",
+    "모델 v3r s43": "2/3",
+    "모델 v3r s44": "2/3"
+   },
+   "F 우려↔실현": {
+    "기존 형식 정답": "2/2",
+    "규칙 v1": "2/2",
+    "규칙 v3": "2/2",
+    "모델 v3r s42": "1/2",
+    "모델 v3r s43": "2/2",
+    "모델 v3r s44": "2/2"
+   },
+   "G 압력↔실제": {
+    "기존 형식 정답": "0/2",
+    "규칙 v1": "0/2",
+    "규칙 v3": "0/2",
+    "모델 v3r s42": "1/2",
+    "모델 v3r s43": "0/2",
+    "모델 v3r s44": "0/2"
+   },
+   "전체": {
+    "기존 형식 정답": "10/25",
+    "규칙 v1": "12/25",
+    "규칙 v3": "12/25",
+    "모델 v3r s42": "14/25",
+    "모델 v3r s43": "11/25",
+    "모델 v3r s44": "11/25"
+   }
+  },
+  "sentence_acc": {
+   "규칙 v1": "31/50",
+   "규칙 v3": "31/50",
+   "모델 v3r s42": "27/50",
+   "모델 v3r s43": "32/50",
+   "모델 v3r s44": "31/50"
+  },
+  "pair_correct": {
+   "규칙 v1": "3/25",
+   "규칙 v3": "3/25",
+   "모델 v3r s42": "3/25",
+   "모델 v3r s43": "3/25",
+   "모델 v3r s44": "3/25"
+  },
+  "systems": [
+   "기존 형식 정답",
+   "규칙 v1",
+   "규칙 v3",
+   "모델 v3r s42",
+   "모델 v3r s43",
+   "모델 v3r s44"
+  ]
+ },
+ "label_loss": {
+  "label_sets": [
+   "pilot",
+   "G-dev",
+   "train1"
+  ],
+  "sentences": 350,
+  "counts": {
+   "언급": 1015,
+   "유형:위험요인": 52,
+   "버려짐": 407,
+   "유형:변수": 858,
+   "남음": 608,
+   "남은 방향 언급": 441,
+   "남은 방향 언급 중 수준이 아님(측면 정보 사라짐)": 165,
+   "유형:정책조치": 80,
+   "유형:사건충격": 25,
+   "남은 방향 언급 중 실현이 아님(사실성 정보 사라짐)": 82,
+   "문장 유형 FACT인데 언급은 실현이 아님": 8
+  },
+  "mixed_fact_sentences": 47,
+  "aspect_x_dir": {
+   "수준·상승": 231,
+   "수준·하락": 153,
+   "추세·상승": 50,
+   "변화율·하락": 49,
+   "추세·하락": 27,
+   "수준·유지": 27,
+   "변화율·상승": 18,
+   "추세·유지": 14,
+   "변화율·유지": 9,
+   "격차·하락": 7,
+   "기대·전망치·하락": 7,
+   "격차·상승": 6,
+   "변동성·상승": 6,
+   "압력·부담·상승": 5,
+   "압력·부담·하락": 5,
+   "기대·전망치·상승": 4,
+   "변동성·유지": 1,
+   "압력·부담·유지": 1
+  },
+  "factuality_of_directed_vars": {
+   "실현": 519,
+   "불확실": 24,
+   "전망": 61,
+   "조건": 12,
+   "부정": 4
+  }
+ }
+}

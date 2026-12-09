@@ -1,0 +1,4352 @@
+[
+ {
+  "query": "물가가 오를 것 같다",
+  "parsed": {
+   "start": "물가",
+   "dir": "UP",
+   "surprise": null,
+   "priced_in": false,
+   "modality": "FACT"
+  },
+  "scenarios": [
+   {
+    "id": "A",
+    "title": "물가 상승의 기본 경로",
+    "summary": "문서와 교과서의 인과 경로를 따라 영향이 퍼지는 경우",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.502,
+      "confidence": "높음",
+      "alt_path": "물가 → 소비 → 기준금리",
+      "path": "물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 0.489,
+      "confidence": "중간",
+      "alt_path": "물가 → 소비 → 경기 → 시장금리",
+      "path": "물가 → 기준금리 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.21,
+      "confidence": "중간",
+      "alt_path": "물가 → 기준금리 → 환율",
+      "path": "물가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.497,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "물가 → 기준금리 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "DOWN",
+      "score": -0.283,
+      "confidence": "중간",
+      "alt_path": "물가 → 기준금리 → 주택가격",
+      "path": "물가 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.419,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "물가 → 소비 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.123,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "물가 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.648,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.416,
+      "confidence": "중간",
+      "alt_path": "물가 → 소비 → 투자",
+      "path": "물가 → 기준금리 → 시장금리 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.101,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "물가 → 기준금리 → 해외 경기 → 수출"
+     },
+     {
+      "target": "가계부채",
+      "dir": "DOWN",
+      "score": -0.414,
+      "confidence": "중간",
+      "alt_path": "물가 → 주택가격 → 가계부채",
+      "path": "물가 → 기준금리 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 상승"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 상승"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "물가 → 소비",
+      "sign": -1,
+      "sources": [
+       "문서"
+      ],
+      "support": 15,
+      "why": null,
+      "sentences": [
+       {
+        "sid": "10090341-0006",
+        "text": "이어서 동 위원은 관련 부서에 환율상승 등으로 수입 소비재 물가가 오름세를 보이고 있는데, 이로 인한 민간소비 회복 지연 가능성이 없는지 질의하였음",
+        "meeting_date": "2025-02-25",
+        "release_date": "2025-03-18",
+        "modality": "OTHER",
+        "cdir": "UP",
+        "edir": "DOWN",
+        "sign": -1,
+        "doc_id": "10090341"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "중간",
+     "path": "물가 → 기준금리 → 주가",
+     "alt_path": ""
+    }
+   },
+   {
+    "id": "B1",
+    "title": "물가 상승의 원인이 '유가 상승'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.38,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 0.515,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "유가 → 물가 → 기준금리 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.246,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.196,
+      "confidence": "낮음",
+      "alt_path": "유가 → 수출 → 경기 → 주가",
+      "path": "유가 → 물가 → 기준금리 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "UP",
+      "score": 0.411,
+      "confidence": "중간",
+      "alt_path": "유가 → 시장금리 → 주택가격",
+      "path": "유가 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "MIXED",
+      "score": 0.15,
+      "confidence": "낮음",
+      "alt_path": "유가 → 경기",
+      "path": "유가 → 수출 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "FLAT",
+      "score": -0.011,
+      "confidence": "낮음",
+      "alt_path": "유가 → 수출 → 고용",
+      "path": "유가 → 물가 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.312,
+      "confidence": "중간",
+      "alt_path": "유가 → 수출 → 소비",
+      "path": "유가 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": 0.056,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 투자",
+      "path": "유가 → 주택가격 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.428,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.871,
+      "confidence": "높음",
+      "alt_path": "유가 → 경기 → 물가",
+      "path": "유가 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "MIXED",
+      "score": 0.052,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 가계부채",
+      "path": "유가 → 주택가격 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 상승"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 상승"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "MIXED",
+      "score": 0.15,
+      "confidence": "낮음",
+      "alt_path": "유가 → 경기",
+      "path": "유가 → 수출 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.312,
+      "confidence": "중간",
+      "alt_path": "유가 → 수출 → 소비",
+      "path": "유가 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": 0.056,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 투자",
+      "path": "유가 → 주택가격 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.428,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "유가 → 물가",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "학습자료"
+      ],
+      "support": 211,
+      "why": "원자재 → 인플레이션",
+      "sentences": [
+       {
+        "sid": "219918-0128",
+        "text": "소비자물가는 저유가 수요부진 등의 영향으로 당분간 물가안정목표 2%를 하회하는 1% 내외의 상승률을 이어갈 것으로 예상됨",
+        "meeting_date": "2016-06-09",
+        "release_date": "2016-06-28",
+        "modality": "FORECAST",
+        "cdir": "DOWN",
+        "edir": "DOWN",
+        "sign": 1,
+        "doc_id": "219918"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "낮음",
+     "path": "유가 → 물가 → 기준금리 → 주가",
+     "alt_path": "유가 → 수출 → 경기 → 주가"
+    }
+   },
+   {
+    "id": "B2",
+    "title": "물가 상승의 원인이 '환율 상승'인 경우",
+    "summary": "물가는 오르는데 경기는 약해지는 조합 — 스태그플레이션 우려, 금리 정책이 딜레마에 놓인다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.355,
+      "confidence": "중간",
+      "alt_path": "환율 → 물가 → 소비 → 기준금리",
+      "path": "환율 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 0.243,
+      "confidence": "중간",
+      "alt_path": "환율 → 시장금리",
+      "path": "환율 → 물가 → 기준금리 → 시장금리"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.388,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "환율 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "MIXED",
+      "score": 0.021,
+      "confidence": "낮음",
+      "alt_path": "환율 → 물가 → 기준금리 → 주택가격",
+      "path": "환율 → 물가 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.098,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비 → 경기",
+      "path": "환율 → 물가 → 소비 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.075,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": -0.069,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비",
+      "path": "환율 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.082,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 기준금리 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.127,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.72,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "환율 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "DOWN",
+      "score": -0.059,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 기준금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.098,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비 → 경기",
+      "path": "환율 → 물가 → 소비 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": -0.069,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비",
+      "path": "환율 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.082,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 기준금리 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.127,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "환율 → 물가",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 43,
+      "why": "환율 상승 → 수입물가 상승",
+      "sentences": [
+       {
+        "sid": "10097000-0235",
+        "text": "물가는 높은 환율 수준에도 불구하고 마이너스 GDP갭 지속에 따른 제한적인 수요측 압력, 정부의 물가안정 대책 등으로 대체로 안정된 흐름을 이어갈 것으로 보입니다",
+        "meeting_date": "2026-02-26",
+        "release_date": "2026-03-17",
+        "modality": "FORECAST",
+        "cdir": "DOWN",
+        "edir": "DOWN",
+        "sign": 1,
+        "doc_id": "10097000"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "중간",
+     "path": "환율 → 주가",
+     "alt_path": ""
+    }
+   },
+   {
+    "id": "B3",
+    "title": "물가 상승의 원인이 '경기 상승'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.909,
+      "confidence": "높음",
+      "alt_path": "경기 → 시장금리 → 소비 → 기준금리",
+      "path": "경기 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 1.109,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "경기 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.151,
+      "confidence": "낮음",
+      "alt_path": "경기 → 물가 → 환율",
+      "path": "경기 → 주가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "UP",
+      "score": 0.477,
+      "confidence": "중간",
+      "alt_path": "경기 → 기준금리 → 주가",
+      "path": "경기 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "DOWN",
+      "score": -0.719,
+      "confidence": "높음",
+      "alt_path": "경기 → 물가 → 주택가격",
+      "path": "경기 → 시장금리 → 주택가격"
+     },
+     {
+      "target": "고용",
+      "dir": "UP",
+      "score": 0.385,
+      "confidence": "중간",
+      "alt_path": "경기 → 물가 → 고용",
+      "path": "경기 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": 0.093,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 소비",
+      "path": "경기 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.104,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 투자",
+      "path": "경기 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.493,
+      "confidence": "중간",
+      "alt_path": "경기 → 기준금리 → 해외 경기 → 수출",
+      "path": "경기 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.903,
+      "confidence": "높음",
+      "alt_path": "경기 → 주가 → 환율 → 물가",
+      "path": "경기 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "DOWN",
+      "score": -0.684,
+      "confidence": "높음",
+      "alt_path": "경기 → 소비 → 가계부채",
+      "path": "경기 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 상승"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 상승"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": 0.093,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 소비",
+      "path": "경기 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.104,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 투자",
+      "path": "경기 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.493,
+      "confidence": "중간",
+      "alt_path": "경기 → 기준금리 → 해외 경기 → 수출",
+      "path": "경기 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "경기 → 물가",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 81,
+      "why": "수요 압력 → 물가 상승",
+      "sentences": [
+       {
+        "sid": "11063510-0124",
+        "text": "이와 관련하여 원/달러 환율 상승으로 수출가격 하락에 따른 성장의 상방요인과 수입가격 상승에 따른 물가의 상방요인이 모두 발생한 것으로 보이는데, 이를 종합한 영향을 어떻게 평가하는지 관련 부서에 질의하였음",
+        "meeting_date": "2026-07-16",
+        "release_date": "2026-08-04",
+        "modality": "OTHER",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "11063510"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "긍정",
+     "dir": "UP",
+     "confidence": "중간",
+     "path": "경기 → 주가",
+     "alt_path": "경기 → 기준금리 → 주가"
+    }
+   },
+   {
+    "id": "C",
+    "title": "시장 기대에 따라 달라지는 경우",
+    "summary": "같은 결과라도 이미 예상된 수준이면 영향이 작고, 예상을 벗어나면 커진다.",
+    "trap": {
+     "usual": "주가 하락",
+     "possible": "예상치보다 낮게 나오면 오히려 상승 (시장은 기대와 실제의 차이에 반응)"
+    },
+    "impacts": [],
+    "stock": null
+   }
+  ],
+  "bok_conditions": [
+   {
+    "text": "또한 동 위원은 최근의 농산물가격 급등이 일시적인 현상인지 아니면 기후변화로 인한 구조적인 현상인지 점검해 볼 필요가 있다고 언급하면서, 우리나라 이외에 다른 나라에서도 기상 여건 악화로 농산물가격이 급등하면서 헤드라인 물가상승률이 근원물가를 크게 상회하는 경우가 있는지 관련 부서에 질의하였음",
+    "meeting_date": "2024-04-12",
+    "doc_id": "10083904",
+    "sid": "10083904-0014"
+   },
+   {
+    "text": "이어서 동 위원은 미국의 경우 사회보장연금의 물가 연동(indexing)을 통해 인플레이션이 높아지면 연금소득이 높아지고, 이에 따라 다시 소비가 늘어나면서 물가를 자극하게 되는 면이 있는데 우리나라 연금의 물가 연동 정도는 미국에 비해 얼마나 되는지 관련 부서에 물었음",
+    "meeting_date": "2023-04-11",
+    "doc_id": "10077183",
+    "sid": "10077183-0083"
+   },
+   {
+    "text": "이에 대해 관련부서에서는 최근 가공식품 가격과 외식 물가가 8% 수준까지 오른 데다 사회적 거리두기 해제 이후 외식 제외 개인서비스 물가도 빠르게 상승하고 있는데, 이들 품목의 가격은 일단 오르면 잘 내려가지 않는 특징이 있어 하반기 물가상승률을 당초 예상보다 상당폭 높이는 요인으로 작용할 것으로 보인다고 답변하였음",
+    "meeting_date": "2022-07-13",
+    "doc_id": "10072057",
+    "sid": "10072057-0038"
+   },
+   {
+    "text": "최근 기대인플레이션도 높아지고 있는데 이러한 물가 불안심리가 장기화될 경우 임금과 제품가격 인상폭 등에 영향을 미쳐 물가상승압력을 추가 확대시킬 가능성이 높아 보임",
+    "meeting_date": "2022-01-14",
+    "doc_id": "10068856",
+    "sid": "10068856-0227"
+   }
+  ],
+  "strategies": {
+   "패시브": "적립 계획 유지. 경제 전망에 따라 매수 여부를 바꾸면 시장 타이밍 전략으로 변질된다.",
+   "가치투자": "금리·성장 변화를 할인율과 현금흐름에 반영해 내재가치를 다시 계산하고, 시장가격과 비교한다.",
+   "자산배분": "자산군별 기대수익·위험·상관관계를 다시 점검하고 비중을 검토한다 (전술적 자산배분일 때).",
+   "스윙": "이미 가격에 반영됐는지, 추세·진입 신호·손절 조건·손익비를 확인한 뒤에만 진입한다."
+  },
+  "disclaimer": "이 결과는 예측이 아니라, 한국은행 의사록과 학습자료에 나타난 인과 경로의 정리입니다. 투자 권유가 아닙니다."
+ },
+ {
+  "query": "물가가 예상보다 크게 오르면",
+  "parsed": {
+   "start": "물가",
+   "dir": "UP",
+   "surprise": "UP",
+   "priced_in": false,
+   "modality": "FORECAST"
+  },
+  "scenarios": [
+   {
+    "id": "A",
+    "title": "물가 상승의 기본 경로",
+    "summary": "문서와 교과서의 인과 경로를 따라 영향이 퍼지는 경우",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.502,
+      "confidence": "높음",
+      "alt_path": "물가 → 소비 → 기준금리",
+      "path": "물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 0.489,
+      "confidence": "중간",
+      "alt_path": "물가 → 소비 → 경기 → 시장금리",
+      "path": "물가 → 기준금리 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.21,
+      "confidence": "중간",
+      "alt_path": "물가 → 기준금리 → 환율",
+      "path": "물가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.497,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "물가 → 기준금리 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "DOWN",
+      "score": -0.283,
+      "confidence": "중간",
+      "alt_path": "물가 → 기준금리 → 주택가격",
+      "path": "물가 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.419,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "물가 → 소비 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.123,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "물가 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.648,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.416,
+      "confidence": "중간",
+      "alt_path": "물가 → 소비 → 투자",
+      "path": "물가 → 기준금리 → 시장금리 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.101,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "물가 → 기준금리 → 해외 경기 → 수출"
+     },
+     {
+      "target": "가계부채",
+      "dir": "DOWN",
+      "score": -0.414,
+      "confidence": "중간",
+      "alt_path": "물가 → 주택가격 → 가계부채",
+      "path": "물가 → 기준금리 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 상승"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 상승"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "물가 → 소비",
+      "sign": -1,
+      "sources": [
+       "문서"
+      ],
+      "support": 15,
+      "why": null,
+      "sentences": [
+       {
+        "sid": "10090341-0006",
+        "text": "이어서 동 위원은 관련 부서에 환율상승 등으로 수입 소비재 물가가 오름세를 보이고 있는데, 이로 인한 민간소비 회복 지연 가능성이 없는지 질의하였음",
+        "meeting_date": "2025-02-25",
+        "release_date": "2025-03-18",
+        "modality": "OTHER",
+        "cdir": "UP",
+        "edir": "DOWN",
+        "sign": -1,
+        "doc_id": "10090341"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "중간",
+     "path": "물가 → 기준금리 → 주가",
+     "alt_path": ""
+    }
+   },
+   {
+    "id": "B1",
+    "title": "물가 상승의 원인이 '유가 상승'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.38,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 0.515,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "유가 → 물가 → 기준금리 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.246,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.196,
+      "confidence": "낮음",
+      "alt_path": "유가 → 수출 → 경기 → 주가",
+      "path": "유가 → 물가 → 기준금리 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "UP",
+      "score": 0.411,
+      "confidence": "중간",
+      "alt_path": "유가 → 시장금리 → 주택가격",
+      "path": "유가 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "MIXED",
+      "score": 0.15,
+      "confidence": "낮음",
+      "alt_path": "유가 → 경기",
+      "path": "유가 → 수출 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "FLAT",
+      "score": -0.011,
+      "confidence": "낮음",
+      "alt_path": "유가 → 수출 → 고용",
+      "path": "유가 → 물가 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.312,
+      "confidence": "중간",
+      "alt_path": "유가 → 수출 → 소비",
+      "path": "유가 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": 0.056,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 투자",
+      "path": "유가 → 주택가격 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.428,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.871,
+      "confidence": "높음",
+      "alt_path": "유가 → 경기 → 물가",
+      "path": "유가 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "MIXED",
+      "score": 0.052,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 가계부채",
+      "path": "유가 → 주택가격 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 상승"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 상승"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "MIXED",
+      "score": 0.15,
+      "confidence": "낮음",
+      "alt_path": "유가 → 경기",
+      "path": "유가 → 수출 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.312,
+      "confidence": "중간",
+      "alt_path": "유가 → 수출 → 소비",
+      "path": "유가 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": 0.056,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 투자",
+      "path": "유가 → 주택가격 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.428,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "유가 → 물가",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "학습자료"
+      ],
+      "support": 211,
+      "why": "원자재 → 인플레이션",
+      "sentences": [
+       {
+        "sid": "219918-0128",
+        "text": "소비자물가는 저유가 수요부진 등의 영향으로 당분간 물가안정목표 2%를 하회하는 1% 내외의 상승률을 이어갈 것으로 예상됨",
+        "meeting_date": "2016-06-09",
+        "release_date": "2016-06-28",
+        "modality": "FORECAST",
+        "cdir": "DOWN",
+        "edir": "DOWN",
+        "sign": 1,
+        "doc_id": "219918"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "낮음",
+     "path": "유가 → 물가 → 기준금리 → 주가",
+     "alt_path": "유가 → 수출 → 경기 → 주가"
+    }
+   },
+   {
+    "id": "B2",
+    "title": "물가 상승의 원인이 '환율 상승'인 경우",
+    "summary": "물가는 오르는데 경기는 약해지는 조합 — 스태그플레이션 우려, 금리 정책이 딜레마에 놓인다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.355,
+      "confidence": "중간",
+      "alt_path": "환율 → 물가 → 소비 → 기준금리",
+      "path": "환율 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 0.243,
+      "confidence": "중간",
+      "alt_path": "환율 → 시장금리",
+      "path": "환율 → 물가 → 기준금리 → 시장금리"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.388,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "환율 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "MIXED",
+      "score": 0.021,
+      "confidence": "낮음",
+      "alt_path": "환율 → 물가 → 기준금리 → 주택가격",
+      "path": "환율 → 물가 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.098,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비 → 경기",
+      "path": "환율 → 물가 → 소비 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.075,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": -0.069,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비",
+      "path": "환율 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.082,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 기준금리 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.127,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.72,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "환율 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "DOWN",
+      "score": -0.059,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 기준금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.098,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비 → 경기",
+      "path": "환율 → 물가 → 소비 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": -0.069,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비",
+      "path": "환율 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.082,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 기준금리 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.127,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "환율 → 물가",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 43,
+      "why": "환율 상승 → 수입물가 상승",
+      "sentences": [
+       {
+        "sid": "10097000-0235",
+        "text": "물가는 높은 환율 수준에도 불구하고 마이너스 GDP갭 지속에 따른 제한적인 수요측 압력, 정부의 물가안정 대책 등으로 대체로 안정된 흐름을 이어갈 것으로 보입니다",
+        "meeting_date": "2026-02-26",
+        "release_date": "2026-03-17",
+        "modality": "FORECAST",
+        "cdir": "DOWN",
+        "edir": "DOWN",
+        "sign": 1,
+        "doc_id": "10097000"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "중간",
+     "path": "환율 → 주가",
+     "alt_path": ""
+    }
+   },
+   {
+    "id": "B3",
+    "title": "물가 상승의 원인이 '경기 상승'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.909,
+      "confidence": "높음",
+      "alt_path": "경기 → 시장금리 → 소비 → 기준금리",
+      "path": "경기 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 1.109,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "경기 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.151,
+      "confidence": "낮음",
+      "alt_path": "경기 → 물가 → 환율",
+      "path": "경기 → 주가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "UP",
+      "score": 0.477,
+      "confidence": "중간",
+      "alt_path": "경기 → 기준금리 → 주가",
+      "path": "경기 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "DOWN",
+      "score": -0.719,
+      "confidence": "높음",
+      "alt_path": "경기 → 물가 → 주택가격",
+      "path": "경기 → 시장금리 → 주택가격"
+     },
+     {
+      "target": "고용",
+      "dir": "UP",
+      "score": 0.385,
+      "confidence": "중간",
+      "alt_path": "경기 → 물가 → 고용",
+      "path": "경기 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": 0.093,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 소비",
+      "path": "경기 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.104,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 투자",
+      "path": "경기 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.493,
+      "confidence": "중간",
+      "alt_path": "경기 → 기준금리 → 해외 경기 → 수출",
+      "path": "경기 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.903,
+      "confidence": "높음",
+      "alt_path": "경기 → 주가 → 환율 → 물가",
+      "path": "경기 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "DOWN",
+      "score": -0.684,
+      "confidence": "높음",
+      "alt_path": "경기 → 소비 → 가계부채",
+      "path": "경기 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 상승"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 상승"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": 0.093,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 소비",
+      "path": "경기 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.104,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 투자",
+      "path": "경기 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.493,
+      "confidence": "중간",
+      "alt_path": "경기 → 기준금리 → 해외 경기 → 수출",
+      "path": "경기 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "경기 → 물가",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 81,
+      "why": "수요 압력 → 물가 상승",
+      "sentences": [
+       {
+        "sid": "11063510-0124",
+        "text": "이와 관련하여 원/달러 환율 상승으로 수출가격 하락에 따른 성장의 상방요인과 수입가격 상승에 따른 물가의 상방요인이 모두 발생한 것으로 보이는데, 이를 종합한 영향을 어떻게 평가하는지 관련 부서에 질의하였음",
+        "meeting_date": "2026-07-16",
+        "release_date": "2026-08-04",
+        "modality": "OTHER",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "11063510"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "긍정",
+     "dir": "UP",
+     "confidence": "중간",
+     "path": "경기 → 주가",
+     "alt_path": "경기 → 기준금리 → 주가"
+    }
+   },
+   {
+    "id": "C",
+    "title": "예상보다 크게 움직인 경우 (서프라이즈)",
+    "summary": "입력에 '예상보다' 표현이 있어 기본 경로의 영향이 더 강하게 나타날 수 있다.",
+    "trap": {
+     "usual": "주가 하락",
+     "possible": "예상치보다 낮게 나오면 오히려 상승 (시장은 기대와 실제의 차이에 반응)"
+    },
+    "impacts": [],
+    "stock": null
+   }
+  ],
+  "bok_conditions": [
+   {
+    "text": "또한 동 위원은 최근의 농산물가격 급등이 일시적인 현상인지 아니면 기후변화로 인한 구조적인 현상인지 점검해 볼 필요가 있다고 언급하면서, 우리나라 이외에 다른 나라에서도 기상 여건 악화로 농산물가격이 급등하면서 헤드라인 물가상승률이 근원물가를 크게 상회하는 경우가 있는지 관련 부서에 질의하였음",
+    "meeting_date": "2024-04-12",
+    "doc_id": "10083904",
+    "sid": "10083904-0014"
+   },
+   {
+    "text": "이어서 동 위원은 미국의 경우 사회보장연금의 물가 연동(indexing)을 통해 인플레이션이 높아지면 연금소득이 높아지고, 이에 따라 다시 소비가 늘어나면서 물가를 자극하게 되는 면이 있는데 우리나라 연금의 물가 연동 정도는 미국에 비해 얼마나 되는지 관련 부서에 물었음",
+    "meeting_date": "2023-04-11",
+    "doc_id": "10077183",
+    "sid": "10077183-0083"
+   },
+   {
+    "text": "이에 대해 관련부서에서는 최근 가공식품 가격과 외식 물가가 8% 수준까지 오른 데다 사회적 거리두기 해제 이후 외식 제외 개인서비스 물가도 빠르게 상승하고 있는데, 이들 품목의 가격은 일단 오르면 잘 내려가지 않는 특징이 있어 하반기 물가상승률을 당초 예상보다 상당폭 높이는 요인으로 작용할 것으로 보인다고 답변하였음",
+    "meeting_date": "2022-07-13",
+    "doc_id": "10072057",
+    "sid": "10072057-0038"
+   },
+   {
+    "text": "최근 기대인플레이션도 높아지고 있는데 이러한 물가 불안심리가 장기화될 경우 임금과 제품가격 인상폭 등에 영향을 미쳐 물가상승압력을 추가 확대시킬 가능성이 높아 보임",
+    "meeting_date": "2022-01-14",
+    "doc_id": "10068856",
+    "sid": "10068856-0227"
+   }
+  ],
+  "strategies": {
+   "패시브": "적립 계획 유지. 경제 전망에 따라 매수 여부를 바꾸면 시장 타이밍 전략으로 변질된다.",
+   "가치투자": "금리·성장 변화를 할인율과 현금흐름에 반영해 내재가치를 다시 계산하고, 시장가격과 비교한다.",
+   "자산배분": "자산군별 기대수익·위험·상관관계를 다시 점검하고 비중을 검토한다 (전술적 자산배분일 때).",
+   "스윙": "이미 가격에 반영됐는지, 추세·진입 신호·손절 조건·손익비를 확인한 뒤에만 진입한다."
+  },
+  "disclaimer": "이 결과는 예측이 아니라, 한국은행 의사록과 학습자료에 나타난 인과 경로의 정리입니다. 투자 권유가 아닙니다."
+ },
+ {
+  "query": "환율이 급등하면",
+  "parsed": {
+   "start": "환율",
+   "dir": "UP",
+   "surprise": "UP",
+   "priced_in": false,
+   "modality": "FACT"
+  },
+  "scenarios": [
+   {
+    "id": "A",
+    "title": "환율 상승의 기본 경로",
+    "summary": "문서와 교과서의 인과 경로를 따라 영향이 퍼지는 경우",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.355,
+      "confidence": "중간",
+      "alt_path": "환율 → 물가 → 소비 → 기준금리",
+      "path": "환율 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 0.243,
+      "confidence": "중간",
+      "alt_path": "환율 → 시장금리",
+      "path": "환율 → 물가 → 기준금리 → 시장금리"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.388,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "환율 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "MIXED",
+      "score": 0.021,
+      "confidence": "낮음",
+      "alt_path": "환율 → 물가 → 기준금리 → 주택가격",
+      "path": "환율 → 물가 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.098,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비 → 경기",
+      "path": "환율 → 물가 → 소비 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.075,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": -0.069,
+      "confidence": "낮음",
+      "alt_path": "환율 → 소비",
+      "path": "환율 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.082,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 기준금리 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.127,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.72,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "환율 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "DOWN",
+      "score": -0.059,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "환율 → 물가 → 기준금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "환율 → 물가",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 43,
+      "why": "환율 상승 → 수입물가 상승",
+      "sentences": [
+       {
+        "sid": "10097000-0235",
+        "text": "물가는 높은 환율 수준에도 불구하고 마이너스 GDP갭 지속에 따른 제한적인 수요측 압력, 정부의 물가안정 대책 등으로 대체로 안정된 흐름을 이어갈 것으로 보입니다",
+        "meeting_date": "2026-02-26",
+        "release_date": "2026-03-17",
+        "modality": "FORECAST",
+        "cdir": "DOWN",
+        "edir": "DOWN",
+        "sign": 1,
+        "doc_id": "10097000"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "중간",
+     "path": "환율 → 주가",
+     "alt_path": ""
+    }
+   },
+   {
+    "id": "B1",
+    "title": "환율 상승의 원인이 '해외 환율 상승'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.084,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 환율 → 물가 → 기준금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.286,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "해외 환율 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.218,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "해외 환율 → 주가"
+     },
+     {
+      "target": "경기",
+      "dir": "UP",
+      "score": 0.087,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 수출 → 경기"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.198,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.175,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 환율 → 물가"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "수출 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 상승"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 상승"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "UP",
+      "score": 0.087,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 수출 → 경기"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.198,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "해외 환율 → 환율",
+      "sign": 1,
+      "sources": [
+       "문서"
+      ],
+      "support": 23,
+      "why": null,
+      "sentences": [
+       {
+        "sid": "10086916-0314",
+        "text": "주가는 급락 후 반등하였고, 장기 국고채금리는 국내외 정책금리 인하에 대한 기대 강화, 외국인의 선물 순매수 등으로 상당폭 낮아졌으며 원/달러 환율은 미 달러화 약세 등으로 하락하였다",
+        "meeting_date": "2024-08-22",
+        "release_date": "2024-09-10",
+        "modality": "FACT",
+        "cdir": "DOWN",
+        "edir": "DOWN",
+        "sign": 1,
+        "doc_id": "10086916"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "중간",
+     "path": "해외 환율 → 주가",
+     "alt_path": ""
+    }
+   },
+   {
+    "id": "C",
+    "title": "예상보다 크게 움직인 경우 (서프라이즈)",
+    "summary": "입력에 '예상보다' 표현이 있어 기본 경로의 영향이 더 강하게 나타날 수 있다.",
+    "trap": null,
+    "impacts": [],
+    "stock": null
+   }
+  ],
+  "bok_conditions": [
+   {
+    "text": "이와 함께 최근 원/달러 환율 상승의 주요 요인이었던 외국인의 리밸런싱이 마무리된다면, 교역조건 개선 등의 요인이 부각되면서 원/달러 환율의 하락 압력이 커질 것으로 보는지 추가 질의하였음",
+    "meeting_date": "2026-07-16",
+    "doc_id": "11063510",
+    "sid": "11063510-0125"
+   },
+   {
+    "text": "고환율은 수출에는 도움이 되겠지만, 장기간 지속될 경우 물가 상승 압력으로 작용할 가능성도 있습니다",
+    "meeting_date": "2025-11-27",
+    "doc_id": "10095167",
+    "sid": "10095167-0334"
+   },
+   {
+    "text": "환율상승에도 불구, 낮은 수요압력, 국제유가 안정 등으로 소비자 물가상승률은 목표치인 2% 부근에 머물고 있지만, 높은 환율이 지속될 경우 상승 압력으로 작용할 가능성이 있습니다",
+    "meeting_date": "2025-10-23",
+    "doc_id": "10094518",
+    "sid": "10094518-0274"
+   },
+   {
+    "text": "또한 환율 상승이 지속되면 수입물가 경로를 통해 물가상승압력을 높이는 것이 사실이지만, 우리나라에서 환율 상승의 소비자물가 전가율이 크지 않을 수 있어 환율 상승이 국내 인플레이션에 미치는 영향도 우려만큼 크지는 않을 것이라고 보고 있음",
+    "meeting_date": "2022-10-12",
+    "doc_id": "10073591",
+    "sid": "10073591-0213"
+   }
+  ],
+  "strategies": {
+   "패시브": "적립 계획 유지. 경제 전망에 따라 매수 여부를 바꾸면 시장 타이밍 전략으로 변질된다.",
+   "가치투자": "금리·성장 변화를 할인율과 현금흐름에 반영해 내재가치를 다시 계산하고, 시장가격과 비교한다.",
+   "자산배분": "자산군별 기대수익·위험·상관관계를 다시 점검하고 비중을 검토한다 (전술적 자산배분일 때).",
+   "스윙": "이미 가격에 반영됐는지, 추세·진입 신호·손절 조건·손익비를 확인한 뒤에만 진입한다."
+  },
+  "disclaimer": "이 결과는 예측이 아니라, 한국은행 의사록과 학습자료에 나타난 인과 경로의 정리입니다. 투자 권유가 아닙니다."
+ },
+ {
+  "query": "미국 금리가 계속 오르면",
+  "parsed": {
+   "start": "미국금리",
+   "dir": "UP",
+   "surprise": null,
+   "priced_in": false,
+   "modality": "FACT"
+  },
+  "scenarios": [
+   {
+    "id": "A",
+    "title": "미국금리 상승의 기본 경로",
+    "summary": "문서와 교과서의 인과 경로를 따라 영향이 퍼지는 경우",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "UP",
+      "score": 0.303,
+      "confidence": "중간",
+      "alt_path": "미국금리 → 시장금리 → 소비 → 기준금리",
+      "path": "미국금리 → 환율 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 0.751,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "미국금리 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.749,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "미국금리 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.228,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "미국금리 → 환율 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "DOWN",
+      "score": -0.352,
+      "confidence": "중간",
+      "alt_path": "미국금리 → 환율 → 물가 → 주택가격",
+      "path": "미국금리 → 시장금리 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.653,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "미국금리 → 시장금리 → 투자 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.06,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "미국금리 → 시장금리 → 투자 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.329,
+      "confidence": "중간",
+      "alt_path": "미국금리 → 시장금리 → 가계부채 → 소비",
+      "path": "미국금리 → 시장금리 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.471,
+      "confidence": "중간",
+      "alt_path": "미국금리 → 시장금리 → 소비 → 투자",
+      "path": "미국금리 → 시장금리 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.273,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "미국금리 → 해외 경기 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.371,
+      "confidence": "중간",
+      "alt_path": "미국금리 → 시장금리 → 소비 → 물가",
+      "path": "미국금리 → 환율 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "DOWN",
+      "score": -0.563,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "미국금리 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "DOWN",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "DOWN",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "UP",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인상 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 상승"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 상승"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "미국금리 → 시장금리",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 51,
+      "why": "글로벌 금리 동조화",
+      "sentences": [
+       {
+        "sid": "11063510-0221",
+        "text": "국제금융시장에서는 연준의 금리인상 기대 등으로 미 달러화 지수가 강세를 보이는 한편 장기 국채금리도 상당폭 상승하였고, 주가는 그간 가파르게 상승한 반도체 등 AI 관련 기술주를 중심으로 높은 변동성을 보이고 있습니다",
+        "meeting_date": "2026-07-16",
+        "release_date": "2026-08-04",
+        "modality": "FACT",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "11063510"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "중간",
+     "path": "미국금리 → 환율 → 주가",
+     "alt_path": ""
+    }
+   },
+   {
+    "id": "C",
+    "title": "시장 기대에 따라 달라지는 경우",
+    "summary": "같은 결과라도 이미 예상된 수준이면 영향이 작고, 예상을 벗어나면 커진다.",
+    "trap": null,
+    "impacts": [],
+    "stock": null
+   }
+  ],
+  "bok_conditions": [
+   {
+    "text": "이어서 국내 주가 조정폭과 변동성이 확대된 가운데 향후 미 연준의 금리인상 가능성도 있어 보이는데, 과거 미 연준의 금리인상기에 국내 외국인 자금유출입 흐름이 어떠했는지, 향후 미 연준의 금리인상이 가시화 될 경우 외국인 투자자금이 유출될 가능성에 대해 어떻게 평가하고 있는지 관련 부서에 질의하였음",
+    "meeting_date": "2026-07-16",
+    "doc_id": "11063510",
+    "sid": "11063510-0084"
+   },
+   {
+    "text": "이어서 동 위원은 관련 부서가 금년중 국채 발행물량 확대로 국채 초과공급 이 예상되며 특히 이러한 수급불균형이 상반기에 집중될 것으로 보고 있는데, 최근의 한미 국채금리 역전폭 확대가 장기화되면서 외국인 투자수요가 위축될 경우 국고채 시장의 수급불균형이 한층 심화될 가능성은 없는지 질의하였음",
+    "meeting_date": "2025-01-16",
+    "doc_id": "10089634",
+    "sid": "10089634-0091"
+   },
+   {
+    "text": "한편 일부 위원은 미 연준이 과거와 같이 정책금리를 빠른 속도로 인상하면서 내외금리차가 축소되거나 역전될 경우 자본유출입에 미칠 영향에 대해 관련부서에 질의하였음",
+    "meeting_date": "2021-11-25",
+    "doc_id": "10067916",
+    "sid": "10067916-0176"
+   },
+   {
+    "text": "만일 인플레이션이 예상보다 높게 나타나 연준의 정책금리 인상에 대한 기대가 강화되는 경우 미 장기금리의 상승압력은 확대될 수 있다고 평가하면서, 이 같은 흐름이 내외금리차의 축소로 이어져 외국인의 국내 채권자금 유출입에 영향을 미칠 가능성에 대해 어떻게 보고 있는지 관련부서의 견해를 물었음",
+    "meeting_date": "2021-07-15",
+    "doc_id": "10065875",
+    "sid": "10065875-0121"
+   }
+  ],
+  "strategies": {
+   "패시브": "적립 계획 유지. 경제 전망에 따라 매수 여부를 바꾸면 시장 타이밍 전략으로 변질된다.",
+   "가치투자": "금리·성장 변화를 할인율과 현금흐름에 반영해 내재가치를 다시 계산하고, 시장가격과 비교한다.",
+   "자산배분": "자산군별 기대수익·위험·상관관계를 다시 점검하고 비중을 검토한다 (전술적 자산배분일 때).",
+   "스윙": "이미 가격에 반영됐는지, 추세·진입 신호·손절 조건·손익비를 확인한 뒤에만 진입한다."
+  },
+  "disclaimer": "이 결과는 예측이 아니라, 한국은행 의사록과 학습자료에 나타난 인과 경로의 정리입니다. 투자 권유가 아닙니다."
+ },
+ {
+  "query": "유가가 떨어질 것 같아",
+  "parsed": {
+   "start": "유가",
+   "dir": "DOWN",
+   "surprise": null,
+   "priced_in": false,
+   "modality": "FACT"
+  },
+  "scenarios": [
+   {
+    "id": "A",
+    "title": "유가 하락의 기본 경로",
+    "summary": "문서와 교과서의 인과 경로를 따라 영향이 퍼지는 경우",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.38,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "DOWN",
+      "score": -0.515,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "유가 → 물가 → 기준금리 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "DOWN",
+      "score": -0.246,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "UP",
+      "score": 0.196,
+      "confidence": "낮음",
+      "alt_path": "유가 → 수출 → 경기 → 주가",
+      "path": "유가 → 물가 → 기준금리 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "DOWN",
+      "score": -0.411,
+      "confidence": "중간",
+      "alt_path": "유가 → 시장금리 → 주택가격",
+      "path": "유가 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "MIXED",
+      "score": -0.15,
+      "confidence": "낮음",
+      "alt_path": "유가 → 경기",
+      "path": "유가 → 수출 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "FLAT",
+      "score": 0.011,
+      "confidence": "낮음",
+      "alt_path": "유가 → 수출 → 고용",
+      "path": "유가 → 물가 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "UP",
+      "score": 0.312,
+      "confidence": "중간",
+      "alt_path": "유가 → 수출 → 소비",
+      "path": "유가 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.056,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 투자",
+      "path": "유가 → 주택가격 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.428,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "DOWN",
+      "score": -0.871,
+      "confidence": "높음",
+      "alt_path": "유가 → 경기 → 물가",
+      "path": "유가 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "MIXED",
+      "score": -0.052,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 가계부채",
+      "path": "유가 → 주택가격 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "UP",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "UP",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "DOWN",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 하락"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 하락"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "유가 → 물가",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "학습자료"
+      ],
+      "support": 211,
+      "why": "원자재 → 인플레이션",
+      "sentences": [
+       {
+        "sid": "219918-0128",
+        "text": "소비자물가는 저유가 수요부진 등의 영향으로 당분간 물가안정목표 2%를 하회하는 1% 내외의 상승률을 이어갈 것으로 예상됨",
+        "meeting_date": "2016-06-09",
+        "release_date": "2016-06-28",
+        "modality": "FORECAST",
+        "cdir": "DOWN",
+        "edir": "DOWN",
+        "sign": 1,
+        "doc_id": "219918"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "긍정",
+     "dir": "UP",
+     "confidence": "낮음",
+     "path": "유가 → 물가 → 기준금리 → 주가",
+     "alt_path": "유가 → 수출 → 경기 → 주가"
+    }
+   },
+   {
+    "id": "C",
+    "title": "시장 기대에 따라 달라지는 경우",
+    "summary": "같은 결과라도 이미 예상된 수준이면 영향이 작고, 예상을 벗어나면 커진다.",
+    "trap": null,
+    "impacts": [],
+    "stock": null
+   }
+  ],
+  "bok_conditions": [
+   {
+    "text": "소비자물가는 3개월째 1% 미만의 상승에 그쳤으나 예상경로에서 크게 벗어나지 않았으며, 유가가 재차 하락할 경우 물가목표 수준에 도달하는데 조금 더 시간이 걸릴 것으로 예상됨",
+    "meeting_date": "2016-08-11",
+    "doc_id": "221660",
+    "sid": "221660-0106"
+   }
+  ],
+  "strategies": {
+   "패시브": "적립 계획 유지. 경제 전망에 따라 매수 여부를 바꾸면 시장 타이밍 전략으로 변질된다.",
+   "가치투자": "금리·성장 변화를 할인율과 현금흐름에 반영해 내재가치를 다시 계산하고, 시장가격과 비교한다.",
+   "자산배분": "자산군별 기대수익·위험·상관관계를 다시 점검하고 비중을 검토한다 (전술적 자산배분일 때).",
+   "스윙": "이미 가격에 반영됐는지, 추세·진입 신호·손절 조건·손익비를 확인한 뒤에만 진입한다."
+  },
+  "disclaimer": "이 결과는 예측이 아니라, 한국은행 의사록과 학습자료에 나타난 인과 경로의 정리입니다. 투자 권유가 아닙니다."
+ },
+ {
+  "query": "경기 침체가 오면",
+  "parsed": {
+   "start": "경기",
+   "dir": "DOWN",
+   "surprise": null,
+   "priced_in": false,
+   "modality": "FACT"
+  },
+  "scenarios": [
+   {
+    "id": "A",
+    "title": "경기 하락의 기본 경로",
+    "summary": "문서와 교과서의 인과 경로를 따라 영향이 퍼지는 경우",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.909,
+      "confidence": "높음",
+      "alt_path": "경기 → 시장금리 → 소비 → 기준금리",
+      "path": "경기 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "DOWN",
+      "score": -1.109,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "경기 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "DOWN",
+      "score": -0.151,
+      "confidence": "낮음",
+      "alt_path": "경기 → 물가 → 환율",
+      "path": "경기 → 주가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.477,
+      "confidence": "중간",
+      "alt_path": "경기 → 기준금리 → 주가",
+      "path": "경기 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "UP",
+      "score": 0.719,
+      "confidence": "높음",
+      "alt_path": "경기 → 물가 → 주택가격",
+      "path": "경기 → 시장금리 → 주택가격"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.385,
+      "confidence": "중간",
+      "alt_path": "경기 → 물가 → 고용",
+      "path": "경기 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": -0.093,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 소비",
+      "path": "경기 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": 0.104,
+      "confidence": "낮음",
+      "alt_path": "경기 → 시장금리 → 투자",
+      "path": "경기 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.493,
+      "confidence": "중간",
+      "alt_path": "경기 → 기준금리 → 해외 경기 → 수출",
+      "path": "경기 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "DOWN",
+      "score": -0.903,
+      "confidence": "높음",
+      "alt_path": "경기 → 주가 → 환율 → 물가",
+      "path": "경기 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "UP",
+      "score": 0.684,
+      "confidence": "높음",
+      "alt_path": "경기 → 소비 → 가계부채",
+      "path": "경기 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "UP",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "UP",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "DOWN",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 하락"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 하락"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "경기 → 시장금리",
+      "sign": 1,
+      "sources": [
+       "문서"
+      ],
+      "support": 27,
+      "why": null,
+      "sentences": [
+       {
+        "sid": "10095167-0169",
+        "text": "이에 대해 관련 부서는 최근 장기금리 상승은 미 연준의 추가 금리인하 기대 약화, 국내 경기개선 기대 등으로 기대단기금리가 높아진 데 주로 기인하며, 중장기물 발행물량 확대 등 수급요인도 일부 작용한 것으로 보인다고 답변하였음",
+        "meeting_date": "2025-11-27",
+        "release_date": "2025-12-16",
+        "modality": "FACT",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "10095167"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "중간",
+     "path": "경기 → 주가",
+     "alt_path": "경기 → 기준금리 → 주가"
+    }
+   },
+   {
+    "id": "B1",
+    "title": "경기 하락의 원인이 '해외 경기 하락'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.724,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 기준금리",
+      "path": "해외 경기 → 경기 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "DOWN",
+      "score": -0.619,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "해외 경기 → 경기 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.055,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 경기 → 경기 → 주가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.696,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 경기 → 기준금리 → 주가",
+      "path": "해외 경기 → 경기 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "UP",
+      "score": 0.383,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "해외 경기 → 경기 → 시장금리 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -1.54,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 해외 기준금리 → 경기",
+      "path": "해외 경기 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.618,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "해외 경기 → 수출 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.442,
+      "confidence": "중간",
+      "alt_path": "해외 경기 → 경기 → 시장금리 → 소비",
+      "path": "해외 경기 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.638,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 경기 → 시장금리 → 투자",
+      "path": "해외 경기 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -1.156,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "해외 경기 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "DOWN",
+      "score": -0.953,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 해외 기준금리 → 경기 → 물가",
+      "path": "해외 경기 → 경기 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "UP",
+      "score": 0.277,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "해외 경기 → 경기 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "UP",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "UP",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "DOWN",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -1.54,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 해외 기준금리 → 경기",
+      "path": "해외 경기 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.442,
+      "confidence": "중간",
+      "alt_path": "해외 경기 → 경기 → 시장금리 → 소비",
+      "path": "해외 경기 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.638,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 경기 → 시장금리 → 투자",
+      "path": "해외 경기 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -1.156,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "해외 경기 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "해외 경기 → 경기",
+      "sign": 1,
+      "sources": [
+       "문서"
+      ],
+      "support": 92,
+      "why": null,
+      "sentences": [
+       {
+        "sid": "10097000-0381",
+        "text": "27년에는 내수 회복세가 지속되는 가운데 수출도 세계경제 성장세 지속, 반도체 공급능력 확충 등으로 증가하며 1.8%의 견조한 성장세를 나타낼 전망이다",
+        "meeting_date": "2026-02-26",
+        "release_date": "2026-03-17",
+        "modality": "FORECAST",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "10097000"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "높음",
+     "path": "해외 경기 → 경기 → 주가",
+     "alt_path": "해외 경기 → 경기 → 기준금리 → 주가"
+    }
+   },
+   {
+    "id": "B2",
+    "title": "경기 하락의 원인이 '수출 하락'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.808,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "수출 → 경기 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "DOWN",
+      "score": -0.589,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "수출 → 경기 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "FLAT",
+      "score": 0.011,
+      "confidence": "낮음",
+      "alt_path": "수출 → 경기 → 물가 → 환율",
+      "path": "수출 → 경기 → 주가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.541,
+      "confidence": "높음",
+      "alt_path": "수출 → 경기 → 기준금리 → 주가",
+      "path": "수출 → 경기 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "UP",
+      "score": 0.17,
+      "confidence": "낮음",
+      "alt_path": "수출 → 경기 → 물가 → 주택가격",
+      "path": "수출 → 경기 → 시장금리 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.978,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "수출 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.43,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "수출 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.425,
+      "confidence": "중간",
+      "alt_path": "수출 → 경기 → 시장금리 → 소비",
+      "path": "수출 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.175,
+      "confidence": "낮음",
+      "alt_path": "수출 → 경기 → 시장금리 → 투자",
+      "path": "수출 → 투자"
+     },
+     {
+      "target": "물가",
+      "dir": "DOWN",
+      "score": -0.949,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "수출 → 경기 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "UP",
+      "score": 0.147,
+      "confidence": "낮음",
+      "alt_path": "수출 → 소비 → 가계부채",
+      "path": "수출 → 경기 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "UP",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "UP",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "DOWN",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.978,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "수출 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.425,
+      "confidence": "중간",
+      "alt_path": "수출 → 경기 → 시장금리 → 소비",
+      "path": "수출 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.175,
+      "confidence": "낮음",
+      "alt_path": "수출 → 경기 → 시장금리 → 투자",
+      "path": "수출 → 투자"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "수출 → 경기",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 102,
+      "why": "순수출은 GDP의 구성 요소",
+      "sentences": [
+       {
+        "sid": "11064775-0245",
+        "text": "특히 반도체 수출가격 상승으로 인한 교역조건 개선이 명목성장률을 크게 높이면서 기업이익 확대, 가계소득 개선, 정부 세수 증대 등으로 파급되고, 이에 힘입어 내수도 점차 개선세를 나타낼 것으로 예상됩니다",
+        "meeting_date": "2026-08-27",
+        "release_date": "2026-09-15",
+        "modality": "FORECAST",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "11064775"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "높음",
+     "path": "수출 → 경기 → 주가",
+     "alt_path": "수출 → 경기 → 기준금리 → 주가"
+    }
+   },
+   {
+    "id": "B3",
+    "title": "경기 하락의 원인이 '투자 하락'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.687,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "투자 → 경기 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "DOWN",
+      "score": -0.517,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "투자 → 경기 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "FLAT",
+      "score": 0.011,
+      "confidence": "낮음",
+      "alt_path": "투자 → 경기 → 물가 → 환율",
+      "path": "투자 → 경기 → 주가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.561,
+      "confidence": "높음",
+      "alt_path": "투자 → 경기 → 기준금리 → 주가",
+      "path": "투자 → 경기 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "UP",
+      "score": 0.218,
+      "confidence": "중간",
+      "alt_path": "투자 → 경기 → 물가 → 주택가격",
+      "path": "투자 → 경기 → 시장금리 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -1.023,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "투자 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.401,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "투자 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": -0.181,
+      "confidence": "낮음",
+      "alt_path": "투자 → 경기 → 시장금리 → 소비",
+      "path": "투자 → 경기 → 소비"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.642,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "투자 → 경기 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "DOWN",
+      "score": -0.771,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "투자 → 경기 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "UP",
+      "score": 0.203,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "투자 → 경기 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "UP",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "UP",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "DOWN",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -1.023,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "투자 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "MIXED",
+      "score": -0.181,
+      "confidence": "낮음",
+      "alt_path": "투자 → 경기 → 시장금리 → 소비",
+      "path": "투자 → 경기 → 소비"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.642,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "투자 → 경기 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "투자 → 경기",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 63,
+      "why": "투자는 GDP의 구성 요소",
+      "sentences": [
+       {
+        "sid": "11066448-0359",
+        "text": "국내경제는 수출 및 투자 호조에 힘입어 예상보다 높은 성장세를 지속하였다",
+        "meeting_date": "2026-10-22",
+        "release_date": "2026-11-10",
+        "modality": "FACT",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "11066448"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "높음",
+     "path": "투자 → 경기 → 주가",
+     "alt_path": "투자 → 경기 → 기준금리 → 주가"
+    }
+   },
+   {
+    "id": "C",
+    "title": "시장 기대에 따라 달라지는 경우",
+    "summary": "같은 결과라도 이미 예상된 수준이면 영향이 작고, 예상을 벗어나면 커진다.",
+    "trap": null,
+    "impacts": [],
+    "stock": null
+   }
+  ],
+  "bok_conditions": [
+   {
+    "text": "반도체 경기 호조 지속과 정부의 재정지출 확대가 성장의 하방 압력을 일부 완화하겠지만, 높은 에너지 가격이 지속된다면 어느 정도의 성장세 둔화는 불가피할 것으로 예상됩니다",
+    "meeting_date": "2026-04-10",
+    "doc_id": "10097749",
+    "sid": "10097749-0325"
+   },
+   {
+    "text": "그러나 그동안 높아진 기대인플레이션 수준과 높은 유동성 증가세의 지속 등은 현재의 통화정책 기조가 여전히 상당히 완화적임을 시사하고 있으며, 지금과 같은 경기회복 흐름이 지속된다면 추가적으로 완화 정도의 조정이 필요할 것으로 보임",
+    "meeting_date": "2022-02-24",
+    "doc_id": "10069506",
+    "sid": "10069506-0185"
+   },
+   {
+    "text": "실물경기와 괴리된 자산가격 급등은 금융안정 측면에서의 리스크를 유발할 뿐만 아니라 거시경제 측면에서도 성장 제약요인으로 작용할 우려가 큼. 일반적으로 민간부채가 증가하면 단기적으로 유량효과(flow effect)에 의해 수요가 증가하고 장기적으로 원리금 상환부담이 커지는 저량효과(stock effect)로 인해 수요를 제약하는 효과가 있다고 하나, 최근과 같이 자산가격 급등을 추수하면서 민간부채가 늘어나는 경우는 단기적 수요증가 효과도 제한적인 것으로 보임",
+    "meeting_date": "2021-01-15",
+    "doc_id": "10062771",
+    "sid": "10062771-0173"
+   },
+   {
+    "text": "금융안정 측면에서는 주택가격 상승이 장기간 이어지면서 주택관련 신용이 지속적으로 증가하는 등 금융불균형 위험이 누적되고 있는데, 경기 부진이 장기화될 경우 가계의 채무상환 여력 축소 등으로 관련 리스크가 확대될 우려가 있음",
+    "meeting_date": "2020-08-27",
+    "doc_id": "10060280",
+    "sid": "10060280-0187"
+   }
+  ],
+  "strategies": {
+   "패시브": "적립 계획 유지. 경제 전망에 따라 매수 여부를 바꾸면 시장 타이밍 전략으로 변질된다.",
+   "가치투자": "금리·성장 변화를 할인율과 현금흐름에 반영해 내재가치를 다시 계산하고, 시장가격과 비교한다.",
+   "자산배분": "자산군별 기대수익·위험·상관관계를 다시 점검하고 비중을 검토한다 (전술적 자산배분일 때).",
+   "스윙": "이미 가격에 반영됐는지, 추세·진입 신호·손절 조건·손익비를 확인한 뒤에만 진입한다."
+  },
+  "disclaimer": "이 결과는 예측이 아니라, 한국은행 의사록과 학습자료에 나타난 인과 경로의 정리입니다. 투자 권유가 아닙니다."
+ },
+ {
+  "query": "집값이 오르면",
+  "parsed": {
+   "start": "주택가격",
+   "dir": "UP",
+   "surprise": null,
+   "priced_in": false,
+   "modality": "FACT"
+  },
+  "scenarios": [
+   {
+    "id": "A",
+    "title": "주택가격 상승의 기본 경로",
+    "summary": "문서와 교과서의 인과 경로를 따라 영향이 퍼지는 경우",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.081,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "주택가격 → 가계부채 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "UP",
+      "score": 0.063,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "주택가격 → 경기 → 시장금리"
+     },
+     {
+      "target": "주가",
+      "dir": "UP",
+      "score": 0.164,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "주택가격 → 경기 → 주가"
+     },
+     {
+      "target": "경기",
+      "dir": "UP",
+      "score": 0.251,
+      "confidence": "중간",
+      "alt_path": "주택가격 → 가계부채 → 소비 → 경기",
+      "path": "주택가격 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.115,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "주택가격 → 가계부채 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "UP",
+      "score": 0.241,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "주택가격 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "UP",
+      "score": 0.05,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "주택가격 → 경기 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "UP",
+      "score": 0.218,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "주택가격 → 경기 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "UP",
+      "score": 0.472,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "주택가격 → 가계부채"
+     }
+    ],
+    "assets": [],
+    "evidence": [
+     {
+      "edge": "주택가격 → 가계부채",
+      "sign": 1,
+      "sources": [
+       "문서"
+      ],
+      "support": 42,
+      "why": null,
+      "sentences": [
+       {
+        "sid": "11064775-0276",
+        "text": "당분간 주택가격은 수도권 중저가 주택을 중심으로 상승세를 지속하고 가계대출 역시 증가 압력이 지속될 것으로 예상되는 만큼, 주택시장 상황과 가계부채 흐름에 대한 경각심을 가지고 면밀히 점검해나가야 하겠습니다",
+        "meeting_date": "2026-08-27",
+        "release_date": "2026-09-15",
+        "modality": "FACT",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "11064775"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "긍정",
+     "dir": "UP",
+     "confidence": "낮음",
+     "path": "주택가격 → 경기 → 주가",
+     "alt_path": ""
+    }
+   },
+   {
+    "id": "C",
+    "title": "시장 기대에 따라 달라지는 경우",
+    "summary": "같은 결과라도 이미 예상된 수준이면 영향이 작고, 예상을 벗어나면 커진다.",
+    "trap": null,
+    "impacts": [],
+    "stock": null
+   }
+  ],
+  "bok_conditions": [
+   {
+    "text": "이와 함께 동 위원은 가계부채 잔액이 늘어나면 소비가 제약되는 효과도 있으나 가계부채 증가가 대부분 주택가격 상승 과정에서 나타난다는 점을 감안한다면 부의 효과를 함께 고려해야 하는 것은 아닌지 관련 부서에 질의하였음",
+    "meeting_date": "2025-11-27",
+    "doc_id": "10095167",
+    "sid": "10095167-0048"
+   },
+   {
+    "text": "서울 주택가격 상승세가 주변 지역으로 파급되면 금융안정 저해요인으로 작용할 수 있는 바 이번에 강화된 부동산정책의 효과가 어떤 양상으로 나타날지 당분간 지켜봐야 할 것입니다",
+    "meeting_date": "2025-10-23",
+    "doc_id": "10094518",
+    "sid": "10094518-0276"
+   },
+   {
+    "text": "최근 대출 규제, 금리 상승 등으로 주택경기가 다소 둔화되었으나 집값 상승 기대감은 여전히 남아있어 금융여건이 완화되면 잠재된 대출수요가 빠르게 확대될 가능성이 있음",
+    "meeting_date": "2023-11-30",
+    "doc_id": "10081216",
+    "sid": "10081216-0210"
+   },
+   {
+    "text": "그 외에도 주택가격 및 전세가격 상승이 시차를 두고 반영되는 점과 환율 움직임 등을 감안한다면 정책 목표치를 상회하는 물가 상승세가 앞으로도 상당기간 지속될 가능성이 높아 보임",
+    "meeting_date": "2021-11-25",
+    "doc_id": "10067916",
+    "sid": "10067916-0198"
+   }
+  ],
+  "strategies": {
+   "패시브": "적립 계획 유지. 경제 전망에 따라 매수 여부를 바꾸면 시장 타이밍 전략으로 변질된다.",
+   "가치투자": "금리·성장 변화를 할인율과 현금흐름에 반영해 내재가치를 다시 계산하고, 시장가격과 비교한다.",
+   "자산배분": "자산군별 기대수익·위험·상관관계를 다시 점검하고 비중을 검토한다 (전술적 자산배분일 때).",
+   "스윙": "이미 가격에 반영됐는지, 추세·진입 신호·손절 조건·손익비를 확인한 뒤에만 진입한다."
+  },
+  "disclaimer": "이 결과는 예측이 아니라, 한국은행 의사록과 학습자료에 나타난 인과 경로의 정리입니다. 투자 권유가 아닙니다."
+ },
+ {
+  "query": "수출이 줄어들면",
+  "parsed": {
+   "start": "수출",
+   "dir": "DOWN",
+   "surprise": null,
+   "priced_in": false,
+   "modality": "FACT"
+  },
+  "scenarios": [
+   {
+    "id": "A",
+    "title": "수출 하락의 기본 경로",
+    "summary": "문서와 교과서의 인과 경로를 따라 영향이 퍼지는 경우",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.808,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "수출 → 경기 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "DOWN",
+      "score": -0.589,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "수출 → 경기 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "FLAT",
+      "score": 0.011,
+      "confidence": "낮음",
+      "alt_path": "수출 → 경기 → 물가 → 환율",
+      "path": "수출 → 경기 → 주가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.541,
+      "confidence": "높음",
+      "alt_path": "수출 → 경기 → 기준금리 → 주가",
+      "path": "수출 → 경기 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "UP",
+      "score": 0.17,
+      "confidence": "낮음",
+      "alt_path": "수출 → 경기 → 물가 → 주택가격",
+      "path": "수출 → 경기 → 시장금리 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.978,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "수출 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.43,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "수출 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.425,
+      "confidence": "중간",
+      "alt_path": "수출 → 경기 → 시장금리 → 소비",
+      "path": "수출 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.175,
+      "confidence": "낮음",
+      "alt_path": "수출 → 경기 → 시장금리 → 투자",
+      "path": "수출 → 투자"
+     },
+     {
+      "target": "물가",
+      "dir": "DOWN",
+      "score": -0.949,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "수출 → 경기 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "UP",
+      "score": 0.147,
+      "confidence": "낮음",
+      "alt_path": "수출 → 소비 → 가계부채",
+      "path": "수출 → 경기 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "UP",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "UP",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "DOWN",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "수출 → 경기",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 102,
+      "why": "순수출은 GDP의 구성 요소",
+      "sentences": [
+       {
+        "sid": "11064775-0245",
+        "text": "특히 반도체 수출가격 상승으로 인한 교역조건 개선이 명목성장률을 크게 높이면서 기업이익 확대, 가계소득 개선, 정부 세수 증대 등으로 파급되고, 이에 힘입어 내수도 점차 개선세를 나타낼 것으로 예상됩니다",
+        "meeting_date": "2026-08-27",
+        "release_date": "2026-09-15",
+        "modality": "FORECAST",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "11064775"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "높음",
+     "path": "수출 → 경기 → 주가",
+     "alt_path": "수출 → 경기 → 기준금리 → 주가"
+    }
+   },
+   {
+    "id": "B1",
+    "title": "수출 하락의 원인이 '해외 경기 하락'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.724,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 기준금리",
+      "path": "해외 경기 → 경기 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "DOWN",
+      "score": -0.619,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "해외 경기 → 경기 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "UP",
+      "score": 0.055,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 경기 → 경기 → 주가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "DOWN",
+      "score": -0.696,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 경기 → 기준금리 → 주가",
+      "path": "해외 경기 → 경기 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "UP",
+      "score": 0.383,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "해외 경기 → 경기 → 시장금리 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -1.54,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 해외 기준금리 → 경기",
+      "path": "해외 경기 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "DOWN",
+      "score": -0.618,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "해외 경기 → 수출 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.442,
+      "confidence": "중간",
+      "alt_path": "해외 경기 → 경기 → 시장금리 → 소비",
+      "path": "해외 경기 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.638,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 경기 → 시장금리 → 투자",
+      "path": "해외 경기 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -1.156,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "해외 경기 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "DOWN",
+      "score": -0.953,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 해외 기준금리 → 경기 → 물가",
+      "path": "해외 경기 → 경기 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "UP",
+      "score": 0.277,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "해외 경기 → 경기 → 시장금리 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "UP",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "UP",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "DOWN",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -1.54,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 해외 기준금리 → 경기",
+      "path": "해외 경기 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "DOWN",
+      "score": -0.442,
+      "confidence": "중간",
+      "alt_path": "해외 경기 → 경기 → 시장금리 → 소비",
+      "path": "해외 경기 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "DOWN",
+      "score": -0.638,
+      "confidence": "높음",
+      "alt_path": "해외 경기 → 경기 → 시장금리 → 투자",
+      "path": "해외 경기 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -1.156,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "해외 경기 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "해외 경기 → 수출",
+      "sign": 1,
+      "sources": [
+       "문서",
+       "표준 거시"
+      ],
+      "support": 67,
+      "why": "세계 경기 → 우리 수출 수요",
+      "sentences": [
+       {
+        "sid": "10097000-0285",
+        "text": "앞으로도 소득여건 개선 등에 힘입어 소비 회복세가 확대되고 반도체 경기 호조, 예상보다 양호한 세계경제 흐름 등으로 수출 증가세가 이어지면서 금년 성장률이 당초 전망을 상회할 것으로 예상됩니다",
+        "meeting_date": "2026-02-26",
+        "release_date": "2026-03-17",
+        "modality": "FORECAST",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "10097000"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "부정",
+     "dir": "DOWN",
+     "confidence": "높음",
+     "path": "해외 경기 → 경기 → 주가",
+     "alt_path": "해외 경기 → 경기 → 기준금리 → 주가"
+    }
+   },
+   {
+    "id": "B2",
+    "title": "수출 하락의 원인이 '유가 하락'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.38,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 물가 → 기준금리"
+     },
+     {
+      "target": "시장금리",
+      "dir": "DOWN",
+      "score": -0.515,
+      "confidence": "높음",
+      "alt_path": "",
+      "path": "유가 → 물가 → 기준금리 → 시장금리"
+     },
+     {
+      "target": "환율",
+      "dir": "DOWN",
+      "score": -0.246,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "UP",
+      "score": 0.196,
+      "confidence": "낮음",
+      "alt_path": "유가 → 수출 → 경기 → 주가",
+      "path": "유가 → 물가 → 기준금리 → 주가"
+     },
+     {
+      "target": "주택가격",
+      "dir": "DOWN",
+      "score": -0.411,
+      "confidence": "중간",
+      "alt_path": "유가 → 시장금리 → 주택가격",
+      "path": "유가 → 주택가격"
+     },
+     {
+      "target": "경기",
+      "dir": "MIXED",
+      "score": -0.15,
+      "confidence": "낮음",
+      "alt_path": "유가 → 경기",
+      "path": "유가 → 수출 → 경기"
+     },
+     {
+      "target": "고용",
+      "dir": "FLAT",
+      "score": 0.011,
+      "confidence": "낮음",
+      "alt_path": "유가 → 수출 → 고용",
+      "path": "유가 → 물가 → 고용"
+     },
+     {
+      "target": "소비",
+      "dir": "UP",
+      "score": 0.312,
+      "confidence": "중간",
+      "alt_path": "유가 → 수출 → 소비",
+      "path": "유가 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.056,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 투자",
+      "path": "유가 → 주택가격 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.428,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "DOWN",
+      "score": -0.871,
+      "confidence": "높음",
+      "alt_path": "유가 → 경기 → 물가",
+      "path": "유가 → 물가"
+     },
+     {
+      "target": "가계부채",
+      "dir": "MIXED",
+      "score": -0.052,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 가계부채",
+      "path": "유가 → 주택가격 → 가계부채"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "성장주",
+      "dir": "UP",
+      "why": "높은 할인율에 따른 가치 하락 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "가치주",
+      "dir": "FLAT",
+      "why": "상대적 밸류에이션 부담과 경기 민감도에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "장기채권",
+      "dir": "UP",
+      "why": "금리 상승에 따른 채권가격 하락 위험",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "단기채권",
+      "dir": "FLAT",
+      "why": "상대적으로 낮은 금리 민감도",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "현금성 자산",
+      "dir": "DOWN",
+      "why": "이자수익 증가 가능성",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "금",
+      "dir": "FLAT",
+      "why": "실질금리와 달러 가치 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "원자재",
+      "dir": "FLAT",
+      "why": "인플레이션과 실물 수요 변화에 따라 갈림",
+      "via": "기준금리 인하 압력"
+     },
+     {
+      "asset": "수출 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 하락"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 하락"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "MIXED",
+      "score": -0.15,
+      "confidence": "낮음",
+      "alt_path": "유가 → 경기",
+      "path": "유가 → 수출 → 경기"
+     },
+     {
+      "target": "소비",
+      "dir": "UP",
+      "score": 0.312,
+      "confidence": "중간",
+      "alt_path": "유가 → 수출 → 소비",
+      "path": "유가 → 물가 → 소비"
+     },
+     {
+      "target": "투자",
+      "dir": "MIXED",
+      "score": -0.056,
+      "confidence": "낮음",
+      "alt_path": "유가 → 시장금리 → 투자",
+      "path": "유가 → 주택가격 → 투자"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.428,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "유가 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "유가 → 수출",
+      "sign": 1,
+      "sources": [
+       "문서"
+      ],
+      "support": 23,
+      "why": null,
+      "sentences": [
+       {
+        "sid": "10066515-0378",
+        "text": "상품수지는 상품수출이 증가하겠으나 국제유가 상승 등으로 상품수입이 더 크게 늘면서 흑자폭이 줄어들 것으로 예상됨",
+        "meeting_date": "2021-08-26",
+        "release_date": "2021-09-14",
+        "modality": "FORECAST",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "10066515"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "긍정",
+     "dir": "UP",
+     "confidence": "낮음",
+     "path": "유가 → 물가 → 기준금리 → 주가",
+     "alt_path": "유가 → 수출 → 경기 → 주가"
+    }
+   },
+   {
+    "id": "B3",
+    "title": "수출 하락의 원인이 '해외 환율 하락'인 경우",
+    "summary": "원인이 다르면 함께 움직이는 변수가 달라진다.",
+    "impacts": [
+     {
+      "target": "기준금리",
+      "dir": "DOWN",
+      "score": -0.084,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 환율 → 물가 → 기준금리"
+     },
+     {
+      "target": "환율",
+      "dir": "DOWN",
+      "score": -0.286,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "해외 환율 → 환율"
+     },
+     {
+      "target": "주가",
+      "dir": "UP",
+      "score": 0.218,
+      "confidence": "중간",
+      "alt_path": "",
+      "path": "해외 환율 → 주가"
+     },
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.087,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 수출 → 경기"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.198,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 수출"
+     },
+     {
+      "target": "물가",
+      "dir": "DOWN",
+      "score": -0.175,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 환율 → 물가"
+     }
+    ],
+    "assets": [
+     {
+      "asset": "수출 기업",
+      "dir": "DOWN",
+      "why": "환율 상승 → 원화 환산 수출 수익 증가",
+      "via": "환율 하락"
+     },
+     {
+      "asset": "수입 원자재 의존 기업",
+      "dir": "UP",
+      "why": "환율 상승 → 수입 원가 상승",
+      "via": "환율 하락"
+     }
+    ],
+    "side_effects": [
+     {
+      "target": "경기",
+      "dir": "DOWN",
+      "score": -0.087,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 수출 → 경기"
+     },
+     {
+      "target": "수출",
+      "dir": "DOWN",
+      "score": -0.198,
+      "confidence": "낮음",
+      "alt_path": "",
+      "path": "해외 환율 → 수출"
+     }
+    ],
+    "evidence": [
+     {
+      "edge": "해외 환율 → 수출",
+      "sign": 1,
+      "sources": [
+       "문서"
+      ],
+      "support": 31,
+      "why": null,
+      "sentences": [
+       {
+        "sid": "10074353-0404",
+        "text": "한편 미 달러화는 위험회피심리 완화 등으로 약세를 보였고, 유로화는 중국 코로나 방역 완화에 따른 수출 회복 기대 등이, 파운드화는 감세안 철회 등이 각각 가세하면서 강세를 보였음",
+        "meeting_date": "2022-11-24",
+        "release_date": "2022-12-13",
+        "modality": "FACT",
+        "cdir": "UP",
+        "edir": "UP",
+        "sign": 1,
+        "doc_id": "10074353"
+       }
+      ]
+     }
+    ],
+    "stock": {
+     "verdict": "긍정",
+     "dir": "UP",
+     "confidence": "중간",
+     "path": "해외 환율 → 주가",
+     "alt_path": ""
+    }
+   },
+   {
+    "id": "C",
+    "title": "시장 기대에 따라 달라지는 경우",
+    "summary": "같은 결과라도 이미 예상된 수준이면 영향이 작고, 예상을 벗어나면 커진다.",
+    "trap": null,
+    "impacts": [],
+    "stock": null
+   }
+  ],
+  "bok_conditions": [
+   {
+    "text": "이에 대해 관련 부서는 반도체 경기는 지난 8월 전망에 대체로 부합하거나 소폭 상회할 가능성이 있는 반면 중국이나 유로 지역의 성장세는 당초 예상에 미치지 못할 것으로 보여 수출은 당초 전망에 부합하는 한편, 수입 측면에서는 유가가 크게 상승할 경우 경상수지의 하향 요인으로 작용할 가능성이 있다고 답변하였음",
+    "meeting_date": "2023-10-19",
+    "doc_id": "10080401",
+    "sid": "10080401-0044"
+   },
+   {
+    "text": "수출 부진으로 기업들의 매출이 가파르게 하락할 경우 금융불안이 크게 확대될 수 있어 통화당국의 대응책이 준비되어 있어야 할 것임",
+    "meeting_date": "2020-04-09",
+    "doc_id": "10057918",
+    "sid": "10057918-0152"
+   },
+   {
+    "text": "또한 동 위원은 최근 수출금액 증가율이 둔화되고 있지만 물량 증가율은 상당히 견조한 모습을 나타내고 있는데 이는 반도체를 중심으로 수출단가가 낮아지고 있음을 의미하는 것으로 보이며, 이러한 수출단가 하락세가 지속된다면 수출물량 증가에 의해 GDP 성장률이 유지되어도 투자 등 내수에 부정적 영향을 미칠 가능성이 있다고 언급하면서, 향후 반도체 등의 수출단가가 어떤 추이를 보일 것으로 전망하는지 관련부서에 질의하였음",
+    "meeting_date": "2018-08-31",
+    "doc_id": "10047225",
+    "sid": "10047225-0062"
+   },
+   {
+    "text": "향후 국내경기는 수출 관련 하방리스크가 있겠으나 최근의 소비 및 투자의 회복세가 지속된다면 지난달 전망한 성장경로 상에서 움직일 것으로 예상됨",
+    "meeting_date": "2015-08-13",
+    "doc_id": "212144",
+    "sid": "212144-0111"
+   }
+  ],
+  "strategies": {
+   "패시브": "적립 계획 유지. 경제 전망에 따라 매수 여부를 바꾸면 시장 타이밍 전략으로 변질된다.",
+   "가치투자": "금리·성장 변화를 할인율과 현금흐름에 반영해 내재가치를 다시 계산하고, 시장가격과 비교한다.",
+   "자산배분": "자산군별 기대수익·위험·상관관계를 다시 점검하고 비중을 검토한다 (전술적 자산배분일 때).",
+   "스윙": "이미 가격에 반영됐는지, 추세·진입 신호·손절 조건·손익비를 확인한 뒤에만 진입한다."
+  },
+  "disclaimer": "이 결과는 예측이 아니라, 한국은행 의사록과 학습자료에 나타난 인과 경로의 정리입니다. 투자 권유가 아닙니다."
+ }
+]

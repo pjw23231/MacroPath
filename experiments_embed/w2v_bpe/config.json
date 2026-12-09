@@ -1,0 +1,33 @@
+{
+ "kind": "w2v",
+ "unit": "bpe",
+ "tok_path": "data/processed_v3r/tokenizers/bpe.json",
+ "dim": 128,
+ "window": 5,
+ "neg": 5,
+ "epochs": 3,
+ "subsample_t": 0.0001,
+ "buckets": null,
+ "sentences": 48227,
+ "tokens": 1633778,
+ "history": [
+  {
+   "epoch": 1,
+   "pairs": 5956098,
+   "loss": 2.6285040047463997,
+   "sec": 6.1529200077056885
+  },
+  {
+   "epoch": 2,
+   "pairs": 5957798,
+   "loss": 2.2200888284721176,
+   "sec": 11.915932655334473
+  },
+  {
+   "epoch": 3,
+   "pairs": 5953813,
+   "loss": 2.125760901427946,
+   "sec": 17.642399787902832
+  }
+ ]
+}

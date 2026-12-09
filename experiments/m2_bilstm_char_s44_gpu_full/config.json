@@ -1,0 +1,22 @@
+{
+ "task": "m2",
+ "encoder": "bilstm",
+ "tokenizer": "char",
+ "seed": 44,
+ "model_kw": {
+  "kind": "bilstm",
+  "hidden": 128,
+  "emb": 128,
+  "layers": 2,
+  "heads": 4,
+  "ff": 512,
+  "dropout": 0.2,
+  "max_len": 208
+ },
+ "n_out": 4,
+ "max_len": 200,
+ "params": 789892,
+ "train_items": 49455,
+ "train_sec": 1634.5992629528046,
+ "device": "cuda"
+}

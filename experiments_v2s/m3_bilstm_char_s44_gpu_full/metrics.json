@@ -1,0 +1,56 @@
+{
+ "task": "m3",
+ "encoder": "bilstm",
+ "tokenizer": "char",
+ "seed": 44,
+ "model_kw": {
+  "kind": "bilstm",
+  "hidden": 128,
+  "emb": 128,
+  "layers": 2,
+  "heads": 4,
+  "ff": 512,
+  "dropout": 0.2,
+  "max_len": 208
+ },
+ "n_out": 3,
+ "max_len": 200,
+ "params": 984963,
+ "train_items": 28343,
+ "train_sec": 714.0866622924805,
+ "device": "cuda",
+ "data_dir": "data/processed_v2s",
+ "tok_path": "data/processed_v2s/tokenizers/char.json",
+ "train_kw": {
+  "lr": 0.001,
+  "epochs": 15,
+  "epochs_run": 9,
+  "bs": 64,
+  "patience": 2,
+  "min_epochs": 4,
+  "o_weight": null,
+  "max_train": null
+ },
+ "val_best": 0.9342849499780241,
+ "test_silver": {
+  "accuracy": 0.9441130298273155,
+  "macro_f1": 0.9246174450102554,
+  "per_class": {
+   "NONE": 0.9599,
+   "FWD": 0.9304,
+   "BWD": 0.8835
+  },
+  "causal_f1": 0.9132250580046404
+ },
+ "test_gold": {
+  "accuracy": 0.7949055775142732,
+  "macro_f1": 0.6413370282234188,
+  "per_class": {
+   "NONE": 0.8743,
+   "FWD": 0.4904,
+   "BWD": 0.5593
+  },
+  "causal_f1": 0.5205479452054794,
+  "n": 2277
+ }
+}

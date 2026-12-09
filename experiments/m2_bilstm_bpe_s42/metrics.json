@@ -1,0 +1,54 @@
+{
+ "task": "m2",
+ "encoder": "bilstm",
+ "tokenizer": "bpe",
+ "seed": 42,
+ "model_kw": {
+  "kind": "bilstm",
+  "hidden": 128,
+  "emb": 128,
+  "layers": 2,
+  "heads": 4,
+  "ff": 512,
+  "dropout": 0.2,
+  "max_len": 208
+ },
+ "n_out": 4,
+ "max_len": 200,
+ "params": 1685508,
+ "train_items": 49455,
+ "train_sec": 1299.1663355827332,
+ "device": "cuda",
+ "train_kw": {
+  "lr": 0.001,
+  "epochs": 15,
+  "epochs_run": 15,
+  "bs": 64,
+  "patience": 2,
+  "min_epochs": 4,
+  "o_weight": null,
+  "max_train": null
+ },
+ "val_best": 0.9887539748645604,
+ "test_silver": {
+  "accuracy": 0.9823556370302475,
+  "macro_f1": 0.9799466335050323,
+  "per_class": {
+   "FACT": 0.9872,
+   "FORECAST": 0.9819,
+   "CONDITION": 0.9708,
+   "OTHER": 0.98
+  }
+ },
+ "test_gold": {
+  "accuracy": 0.47368421052631576,
+  "macro_f1": 0.44503583824506515,
+  "per_class": {
+   "FACT": 0.5537,
+   "FORECAST": 0.5647,
+   "CONDITION": 0.3284,
+   "OTHER": 0.3333
+  },
+  "n": 380
+ }
+}

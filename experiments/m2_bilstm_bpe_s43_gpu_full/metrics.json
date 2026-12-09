@@ -1,0 +1,33 @@
+{
+ "task": "m2",
+ "encoder": "bilstm",
+ "tokenizer": "bpe",
+ "seed": 43,
+ "model_kw": {
+  "kind": "bilstm",
+  "hidden": 128,
+  "emb": 128,
+  "layers": 2,
+  "heads": 4,
+  "ff": 512,
+  "dropout": 0.2,
+  "max_len": 208
+ },
+ "n_out": 4,
+ "max_len": 200,
+ "params": 1685508,
+ "train_items": 49455,
+ "train_sec": 1149.5906176567078,
+ "device": "cuda",
+ "val_best": 0.9872009484960789,
+ "test_silver": {
+  "accuracy": 0.9857928505957837,
+  "macro_f1": 0.9852618773913662,
+  "per_class": {
+   "FACT": 0.9888,
+   "FORECAST": 0.9834,
+   "CONDITION": 0.9839,
+   "OTHER": 0.9849
+  }
+ }
+}
