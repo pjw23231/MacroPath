@@ -22,7 +22,7 @@
 1. https://share.streamlit.io → **Create app → Deploy a public app from GitHub**
 2. Repository `pjw23231/MacroPath`, Branch `main`
 3. Main file path: **`app_nn/streamlit_app.py`** (이 폴더의 `requirements.txt`를 읽는다)
-4. App URL: 예 `macropath-nn`
+4. App URL: 아무 이름 (지금 배포된 주소: https://macropath-mihhwhdu7w6qscghbfxkhl.streamlit.app)
 5. **Advanced settings**에서 Python **3.11**
 6. **Deploy**. PyTorch 설치 때문에 첫 배포는 본 앱보다 오래 걸린다(수 분).
 
