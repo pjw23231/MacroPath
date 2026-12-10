@@ -1,0 +1,11 @@
+# 신경망 버전(app_nn/streamlit_app.py)용: 본 앱 패키지 + PyTorch(CPU) + sentencepiece(BPE 토크나이저)
+# 학습·재현용 전체 패키지는 저장소 루트의 requirements.txt
+streamlit==1.68.0
+pandas==3.1.1
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+plotly==7.2.0
+sentencepiece>=0.2
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch

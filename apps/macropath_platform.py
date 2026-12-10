@@ -304,13 +304,35 @@ def read_v3(text):
 
 
 @st.cache_resource
-def load_semantics():
-    """M4(언급 의미): 저장된 모델이 있으면 쓴다 (experiments_m4_export/)."""
+def load_semantics(name=None):
+    """M4(언급 의미): 저장된 모델이 있으면 쓴다 (experiments_m4_export/).
+    name이 없으면 G-dev 점수가 가장 높은 모델(앱 기본), 있으면 그 폴더의 모델."""
     try:
-        from macropath.m4 import Semantics
-        return Semantics()
+        from macropath.m4 import EXPORT, Semantics
+        return Semantics(EXPORT / name if name else None)
     except Exception:  # noqa: BLE001
         return None
+
+
+M4_LABEL = {"tfidf_lr": "TF-IDF · 통계", "transformer_bpe_mlm": "Transformer+MLM · 신경망"}
+
+
+def m4_choices():
+    """저장된 M4 모델 목록 [(폴더 이름, 화면 이름, G-dev 점수)]. 신경망은 PyTorch가 있을 때만."""
+    try:
+        from macropath.m4 import EXPORT
+    except Exception:  # noqa: BLE001
+        return []
+    out = []
+    for mp in sorted(EXPORT.glob("*/meta.json")):
+        meta = json.loads(mp.read_text(encoding="utf-8"))
+        if meta.get("cls") == "nn":
+            try:
+                import torch  # noqa: F401
+            except Exception:  # noqa: BLE001
+                continue
+        out.append((mp.parent.name, M4_LABEL.get(meta["model"], meta["model"]), meta["val"]["mean_f1"]))
+    return out
 
 
 ASPECT_READ = {"변화율": "오르내리는 속도·폭", "추세": "오르내림의 흐름", "압력·부담": "압력·부담", "기대·전망치": "기대·전망 자체",
@@ -346,9 +368,9 @@ def _sem_reading(m, p):
     return what if f == "실현" else f"{what} · 단, {FACT_READ.get(f, f)}"
 
 
-def sem_panel(text, rec):
+def sem_panel(text, rec, name=None):
     """M4 · 언급 의미: 같은 '하락'이라도 수준인지 속도인지, 실제인지 기대인지 가른다."""
-    sem = load_semantics()
+    sem = load_semantics(name)
     if sem is None:
         H('<div class="panel"><h3>M4 · 언급 의미</h3><div class="note">저장된 M4 모델이 없습니다. '
           '<code>python -m macropath.m4 --export transformer_bpe_mlm</code>를 실행하면 이 단계가 켜집니다.</div></div>')
@@ -631,7 +653,7 @@ def sentence_html(text, rec):
     return f'<div class="sent">{"".join(out)}</div>'
 
 
-def nlp_cards(text, rec, title=None, compact=False):
+def nlp_cards(text, rec, title=None, compact=False, m4=None):
     """M1 → M2 → M3 세 단계를 차례로 보여 준다."""
     if title:
         H(f'<div class="note" style="margin:0 0 .4rem;font-size:.86rem;color:var(--text2)"><b>{esc(title)}</b></div>')
@@ -659,7 +681,14 @@ def nlp_cards(text, rec, title=None, compact=False):
     pairs = len(rec["mentions"]) * (len(rec["mentions"]) - 1) // 2
     H(f'<div class="panel"><h3>M3 · 인과 관계</h3><div class="sub">변수 쌍 {pairs}개마다 관계 없음 / 앞→뒤 / 뒤→앞을 고른다{" (규칙 v3.1: 인과 연결 표현과 위치로 판단)" if v3 else ""}.</div>'
       f'{"".join(rels) or "<div class=note>찾은 인과 관계 없음</div>"}</div>')
-    sem_panel(text, rec)
+    if m4 == "both":
+        ch = m4_choices()
+        cols = st.columns(len(ch))
+        for col, (nm, lab, _) in zip(cols, ch):
+            with col:
+                sem_panel(text, rec, nm)
+    else:
+        sem_panel(text, rec, m4)
 
 
 # =====================================================================================
@@ -1595,7 +1624,18 @@ def page_analyzer():
         with b:
             nlp_cards(s, read_v3(s), "최종: 규칙 v3.1 + M4", compact=True)
     elif mode.startswith("최종"):
-        nlp_cards(s, read_v3(s))
+        ch = m4_choices()
+        m4 = None
+        if len(ch) > 1:
+            best = max(ch, key=lambda x: x[2])[0]
+            opts = {f"{lab}{' (앱 기본)' if nm == best else ''}": nm for nm, lab, _ in ch}
+            opts["두 모델 나란히"] = "both"
+            pick = st.segmented_control("M4 모델", list(opts), default=next(k for k, v in opts.items() if v == best),
+                                        key="m4_pick")
+            m4 = opts.get(pick) if pick else None
+            H('<div class="note" style="margin:-.2rem 0 .4rem">앱 기본은 검증셋(G-dev) 점수로 고른 모델입니다. '
+              '최종 시험(G-test)에서는 Transformer+MLM이 가장 높았습니다. 인과 그래프와 시나리오는 앱 기본 모델로 만들었습니다.</div>')
+        nlp_cards(s, read_v3(s), m4=m4)
     else:
         rec = p2(s) if (mode == "v1 학습 모델" and p2) else label_sentence(s)
         nlp_cards(s, rec)

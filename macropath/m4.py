@@ -766,7 +766,7 @@ def load_exported(path) -> object:
     from .tokenizers import load_tokenizer
     m = NeuralModel(meta["kind"], "bpe", kw=meta["kw"], name=meta["model"])
     m.dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    m.tok = load_tokenizer(ROOT / meta["tok_path"])
+    m.tok = load_tokenizer(ROOT / meta["tok_path"].replace("\\", "/"))
     m.net = build_net(meta["kind"], len(m.tok), {h: len(v) for h, v in HEADS.items()}, meta["kw"]).to(m.dev)
     m.net.load_state_dict(torch.load(path / "model.pt", map_location=m.dev))
     m.net.eval()
