@@ -5,9 +5,7 @@
 
 자연어처리 기말 프로젝트 · 전주대학교 인공지능학과 박지완
 
-**온라인에서 바로 보기**: https://macropath-nn.streamlit.app (설치 없이 브라우저에서 앱 실행. 문장 분석기에서 M4를 TF-IDF와 Transformer+MLM(신경망) 중에 고르거나 나란히 볼 수 있습니다. 한동안 안 쓰면 잠들어서, 깨우는 데 1~2분 걸릴 수 있습니다)
-
-PyTorch 없이 가볍게 도는 TF-IDF 전용 버전: https://macropath.streamlit.app (같은 앱, 신경망 선택만 없음)
+**온라인에서 바로 보기**: https://macropath-mihhwhdu7w6qscghbfxkhl.streamlit.app (설치 없이 브라우저에서 앱 실행. 문장 분석기에서 M4를 TF-IDF와 Transformer+MLM(신경망) 중에 고르거나 나란히 볼 수 있습니다. 한동안 안 쓰면 잠들어서, 깨우는 데 1~2분 걸릴 수 있습니다)
 
 ```
 문장:  "유가 상승으로 물가 오름세가 확대될 경우 기준금리 인상 압력이 커질 수 있음"
